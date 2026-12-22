@@ -3,8 +3,6 @@
 A small kernel in the middle connects everything. Each service lives in its own
 folder and each member owns exactly one folder, so nobody edits someone else's files.
 
-**Team members: start with [docs/PROJECT_EXPLAINED.md](docs/PROJECT_EXPLAINED.md)**. It explains how the
-project works and what each member must understand about their own part.
 
 ## Run
 
