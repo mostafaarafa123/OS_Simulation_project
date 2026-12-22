@@ -1,0 +1,2038 @@
+text,label,source,split
+give process 3 486 kb of memory,alloc,synthetic,train
+cat note.txt,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+copy data/log.txt to docs,cp,synthetic,train
+showw readers writers,demo,synthetic,train
+show devices,devices,synthetic,train
+close the  console,exit,synthetic,train
+deallocate process 449,free,synthetic,train
+what can i do,help,synthetic,train
+send pid 405 to the disk,io,synthetic,train
+io log,iolog,synthetic,train
+terminate pid 332,kill,synthetic,train
+lock satus,locks,synthetic,train
+list fles,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory stats,memstats,synthetic,train
+add a directory named dat/log.txt,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+relocae data/log.txt to notes.txt,mv,synthetic,train
+spawn process browser with burst time 14,new,synthetic,train
+show running programs,ps,synthetic,train
+recv53,recv,synthetic,train
+remove file data/log.txt,rm,synthetic,train
+simulate cpu scheduling,run,synthetic,train
+send hello to pid 416,send,synthetic,train
+health check,status,synthetic,train
+new emty file notes.txt,touch,synthetic,train
+assign 461 kbb ram to process 1,alloc,synthetic,train
+read file photos,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+cp a.txt doccs,cp,synthetic,train
+run the  race locked demo,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+leave,exit,synthetic,train
+ree 312,free,synthetic,train
+ ineed help,help,synthetic,train
+send pid 232 to the keyboard,io,synthetic,train
+show io history,iolog,synthetic,train
+terminate pid 473,kill,synthetic,train
+show locks,locks,synthetic,train
+show files in a.txt,ls,synthetic,train
+display the memory layout,mem,synthetic,train
+show fragmentaion,memstats,synthetic,train
+mkdir data/log.txt,mkdir,synthetic,train
+message history,msgs,synthetic,train
+relocate docs to data/log.txt,mv,synthetic,train
+create a process called shell with burst 143,new,synthetic,train
+what processes are running,ps,synthetic,train
+read messages of 475,recv,synthetic,train
+remove file docs,rm,synthetic,train
+eexecute sjf scheduling,run,synthetic,train
+send hello to pid 283,send,synthetic,train
+how is the system doing,status,synthetic,train
+make a new file a.txt,touch,synthetic,train
+give process 3 221 kb of memory,alloc,synthetic,train
+print file eport.md,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+coyp photos to docs,cp,synthetic,train
+simulate a race ocndition,demo,synthetic,train
+list io devices,devices,synthetic,train
+exit,exit,synthetic,train
+gvie back the memory of process 292,free,synthetic,train
+what can  i do,help,synthetic,train
+io 251 dsik,io,synthetic,train
+io wait times,iolog,synthetic,train
+stop process 253,kill,synthetic,train
+who holds the locks,locks,synthetic,train
+show files in rport.md,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory stats,memstats,synthetic,train
+new folder aclled data/log.txt,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+relocate notes.txt to report.md,mv,synthetic,train
+new process compiler burst 214,new,synthetic,train
+display the pprocess table,ps,synthetic,train
+receive messages for process 815,recv,synthetic,train
+remove file data/log.txt,rm,synthetic,train
+run round robin with quantum 468,run,synthetic,train
+send hello topid 386,send,synthetic,train
+show the dashboaard,status,synthetic,train
+new empty file docs,touch,synthetic,train
+reserve 4655 memory for pid 6,alloc,synthetic,train
+cat a.txt,cat,synthetic,train
+benchmark teh schedulers,compare,synthetic,train
+copy the file a.txt into docs,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+show devicse,devices,synthetic,train
+i am done,exit,synthetic,train
+free memory of process 331,free,synthetic,train
+hepl,help,synthetic,train
+request printer for process 276,io,synthetic,train
+device reques tlog,iolog,synthetic,train
+terminate pid 117,kill,synthetic,train
+loc status,locks,synthetic,train
+what files are there,ls,synthetic,train
+show memoyr,mem,synthetic,train
+shwo fragmentation,memstats,synthetic,train
+create directory data/log.txt,mkdir,synthetic,train
+what messags were sent,msgs,synthetic,train
+move a.txt to a.txt,mv,synthetic,train
+new process cmopiler burst 191,new,synthetic,train
+display the process table,ps,synthetic,train
+get the next message for process 174,recv,synthetic,train
+rm ontes.txt,rm,synthetic,train
+use rr algoriithm,run,synthetic,train
+message process 422 from 3,send,synthetic,train
+overview of all services,status,synthetic,train
+new empty file docs,touch,synthetic,train
+alloc 7 50,alloc,synthetic,train
+print fie data/log.txt,cat,synthetic,train
+which scheduing algorithm is best,compare,synthetic,train
+copy data/log.txt to data/log.txt,cp,synthetic,train
+rnu the producer consumer demo,demo,synthetic,train
+list io devicces,devices,synthetic,train
+eixt,exit,synthetic,train
+give back the memory of process 375,free,synthetic,train
+help,help,synthetic,train
+send pid 80 to the keyboard,io,synthetic,train
+list io requests,iolog,synthetic,train
+kill process 443,kill,synthetic,train
+sync status,locks,synthetic,train
+show files in data/log.txt,ls,synthetic,train
+mmeory map,mem,synthetic,train
+show fragmentation,memstats,synthetic,train
+new folder called docs,mkdir,synthetic,train
+messsage history,msgs,synthetic,train
+mv notes.txt photos,mv,synthetic,train
+spawn process shell with burst time 435,new,synthetic,train
+process list,ps,synthetic,train
+read messages of 391,recv,synthetic,train
+rm data/logtxt,rm,synthetic,train
+send a messaage from 3 to 100,send,synthetic,train
+show the dashboard,status,synthetic,train
+new empty fiel data/log.txt,touch,synthetic,train
+give process 6 348 kb of memory,alloc,synthetic,train
+show the content of data/log.txt,cat,synthetic,train
+benchmark the schedulers,compare,synthetic,train
+copy data/log.txt to  photos,cp,synthetic,train
+sync demo rac locked,demo,synthetic,train
+llist io devices,devices,synthetic,train
+bye,exit,synthetic,train
+free 105,free,synthetic,train
+how do i use this,help,synthetic,train
+request printer for process 331,io,synthetic,train
+iow ait times,iolog,synthetic,train
+kill process 7,kill,synthetic,train
+which resources are locked,locks,synthetic,train
+browse the disk,ls,synthetic,train
+display the memory layout,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+add a diirectory named photos,mkdir,synthetic,train
+message historry,msgs,synthetic,train
+put photo sin notes.txt,mv,synthetic,train
+add pocess music 319,new,synthetic,train
+shhow processes,ps,synthetic,train
+receiv emessages for process 34,recv,synthetic,train
+deelete notes.txt,rm,synthetic,train
+start scheduling with fcfs,run,synthetic,train
+send a message from 6 to 367,send,synthetic,train
+how is the system doing,status,synthetic,train
+otuch a.txt,touch,synthetic,train
+give process 2 252 kb of memory,alloc,synthetic,train
+print filed ocs,cat,synthetic,train
+benchmark the schedulers,compare,synthetic,train
+copy docs to a.txt,cp,synthetic,train
+simulate a race condition,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+close the console,exit,synthetic,train
+frree 260,free,synthetic,train
+show commands,help,synthetic,train
+request rpinter for process 85,io,synthetic,train
+io log,iolog,synthetic,train
+stop proces 356,kill,synthetic,train
+show locks,locks,synthetic,train
+what files are there,ls,synthetic,train
+show me the rm,mem,synthetic,train
+show fragmentation,memstats,synthetic,train
+create directory repor.tmd,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+move the file photos into folder report.md,mv,synthetic,train
+creae a process called shell with burst 374,new,synthetic,train
+display the process table,ps,synthetic,train
+get the next message for process 498,recv,synthetic,train
+remove file docs,rm,synthetic,train
+run round robbin with quantum 240,run,synthetic,train
+message process 219 from 3,send,synthetic,train
+show the ashboard,status,synthetic,train
+create file data/log.txt,touch,synthetic,train
+allco 2 488,alloc,synthetic,train
+open report.md,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+make a copy of notes.txt called a.txt,cp,synthetic,train
+hsow readers writers,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+i am done,exit,synthetic,train
+release memory for pid 415,free,synthetic,train
+i need help,help,synthetic,train
+io 146 isk,io,synthetic,train
+list io requests,iolog,synthetic,train
+terminate pid 366,kill,synthetic,train
+sync status,locks,synthetic,train
+browse the disk,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory stats,memstats,synthetic,train
+ake a folder photos,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+relocate photos to report.md,mv,synthetic,train
+add process music 395,new,synthetic,train
+ps,ps,synthetic,train
+recv 242,recv,synthetic,train
+delete notes.txt,rm,synthetic,train
+execute fcfs scheduling,run,synthetic,train
+send hello to pid 41,send,synthetic,train
+show the dashboard,status,synthetic,train
+ttouch report.md,touch,synthetic,train
+assign 171 kb ram to process 1,alloc,synthetic,train
+displaay what is inside a.txt,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+copy report.md to docs,cp,synthetic,train
+sync demo readers writers,demo,synthetic,train
+show devices,devices,synthetic,train
+leve,exit,synthetic,train
+give back the memory of process 289,free,synthetic,train
+hepl,help,synthetic,train
+request printer for process 18,io,synthetic,train
+list io requests,iolog,synthetic,train
+kill 194,kill,synthetic,train
+shhow locks,locks,synthetic,train
+show dirctory contents,ls,synthetic,train
+mem,mem,synthetic,train
+show fragmentattion,memstats,synthetic,train
+mkdir a.txt,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+put docs in report.md,mv,synthetic,train
+add proccess game 498,new,synthetic,train
+ps,ps,synthetic,train
+rec 14,recv,synthetic,train
+delete photos,rm,synthetic,train
+run sjf,run,synthetic,train
+tell process 459 hello,send,synthetic,train
+overview of all services,status,synthetic,train
+create file a.txt,touch,synthetic,train
+alloc 3 365,alloc,synthetic,train
+show the content of data/log.txt,cat,synthetic,train
+compare all scheduling algorithms,compare,synthetic,train
+duplicate report.md a notes.txt,cp,synthetic,train
+show a deadlock,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+bye,exit,synthetic,train
+fre memory of process 272,free,synthetic,train
+show commaands,help,synthetic,train
+send pid 238 to the disk,io,synthetic,train
+io olg,iolog,synthetic,train
+end task 304,kill,synthetic,train
+show locks,locks,synthetic,train
+ls,ls,synthetic,train
+how is memory laid out,mem,synthetic,train
+how much mmory is free,memstats,synthetic,train
+mkae a folder docs,mkdir,synthetic,train
+pc log,msgs,synthetic,train
+mv notes.txt a.tt,mv,synthetic,train
+create a process called browser with burst 239,new,synthetic,train
+show running programs,ps,synthetic,train
+get the next message for process 356,recv,synthetic,train
+get rid of the fie a.txt,rm,synthetic,train
+run round robin with quantum7 ,run,synthetic,train
+message process 30 from 1,send,synthetic,train
+overview of all services,status,synthetic,train
+touch a.txt,touch,synthetic,train
+give process 9 421 kb of memory,alloc,synthetic,train
+display what is inside notes.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+duplicate a.txt as report.md,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+is the printer free,devices,synthetic,train
+bye,exit,synthetic,train
+give back the memory of process 397,free,synthetic,train
+how do i use this,help,synthetic,train
+send pid 118 to the keyboard,io,synthetic,train
+show io history,iolog,synthetic,train
+end task 383,kill,synthetic,train
+show locks,locks,synthetic,train
+what files are therre,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory sstats,memstats,synthetic,train
+add a  directory named docs,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+move data/log.txt to a.txt,mv,synthetic,train
+new process shell burst 17,new,synthetic,train
+display the process table,ps,synthetic,train
+recv 115,recv,synthetic,train
+get rid of the file docs,rm,synthetic,train
+run round roibn with quantum 159,run,synthetic,train
+send a message from 5 to 498,send,synthetic,train
+show the ashboard,status,synthetic,train
+touch photos,touch,synthetic,train
+allocate 10 1kb to process 5,alloc,synthetic,train
+display what is inside data/llog.txt,cat,synthetic,train
+compare all scheduling algorithms,compare,synthetic,train
+copy the file photos into data/log.txt,cp,synthetic,train
+simulat a race condition,demo,synthetic,train
+deviec status,devices,synthetic,train
+quit,exit,synthetic,train
+free 480,free,synthetic,train
+how do i  use this,help,synthetic,train
+io 365 disk,io,synthetic,train
+show io history,iolog,synthetic,train
+end task 255,kill,synthetic,train
+show locks,locks,synthetic,train
+ls,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+make a ffolder photos,mkdir,synthetic,train
+list all ipc messages,msgs,synthetic,train
+mv report.md docs,mv,synthetic,train
+add process shell 69,new,synthetic,train
+process list,ps,synthetic,train
+read messages of 430,recv,synthetic,train
+delete docs,rm,synthetic,train
+chedule the processes using sjf,run,synthetic,train
+tell process 43 hello,send,synthetic,train
+how is the system doing,status,synthetic,train
+make a new file docs,touch,synthetic,train
+give process 3 189 kb of memory,alloc,synthetic,train
+display what is inside docs,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+make a copy of report.md called report.md,cp,synthetic,train
+show readers writers,demo,synthetic,train
+is the printer fee,devices,synthetic,train
+qquit,exit,synthetic,train
+free 463,free,synthetic,train
+what can i do,help,synthetic,train
+io 499 disk,io,synthetic,train
+list io requests,iolog,synthetic,train
+end task 4554,kill,synthetic,train
+loc kstatus,locks,synthetic,train
+what files are there,ls,synthetic,train
+show me tthe ram,mem,synthetic,train
+how much ram is used,memstats,synthetic,train
+mkdir report.md,mkdir,synthetic,train
+messaeg history,msgs,synthetic,train
+move a.txt to notes.txt,mv,synthetic,train
+create a process called music with burst 319,new,synthetic,train
+process list,ps,synthetic,train
+check inbox of pid 370,recv,synthetic,train
+get rid of the file docs,rm,synthetic,train
+use sjf algorithm,run,synthetic,train
+message process 448 from 7,send,synthetic,train
+statuus,status,synthetic,train
+new empty file photos,touch,synthetic,train
+give process 9 169 kb of mmory,alloc,synthetic,train
+display what is inside report.md,cat,synthetic,train
+benchmark the schedulres,compare,synthetic,train
+duplicate data/log.txt as a.txt,cp,synthetic,train
+show a deadlock,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+leave,exit,synthetic,train
+rrelease memory for pid 453,free,synthetic,train
+how do i se this,help,synthetic,train
+send pid 283 to the keyboard,io,synthetic,train
+list io requests,iolog,synthetic,train
+terminate pid 460,kill,synthetic,train
+who holdds the locks,locks,synthetic,train
+ls,ls,synthetic,train
+mem,mem,synthetic,train
+how much memoyr is free,memstats,synthetic,train
+mkdir data//log.txt,mkdir,synthetic,train
+list all ipc messages,msgs,synthetic,train
+put a.txt in report.md,mv,synthetic,train
+spawn process browser with burst time 79,new,synthetic,train
+what processes are running,ps,synthetic,train
+check ibox of pid 68,recv,synthetic,train
+deete docs,rm,synthetic,train
+simulate cpu scheduling,run,synthetic,train
+send 8 227 hello,send,synthetic,train
+staus,status,synthetic,train
+new empty flie a.txt,touch,synthetic,train
+give process 7 389 kb of memory,alloc,synthetic,train
+open a.txt,cat,synthetic,train
+compare all sccheduling algorithms,compare,synthetic,train
+duplicate report.md as docs,cp,synthetic,train
+shw a deadlock,demo,synthetic,train
+is the printer free,devices,synthetic,train
+exit,exit,synthetic,train
+rfee 295,free,synthetic,train
+how do i use this,help,synthetic,train
+send pid 257 to the disk,io,synthetic,train
+hsow io history,iolog,synthetic,train
+end taskk 25,kill,synthetic,train
+lock status,locks,synthetic,train
+show directory cntents,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+create directory photos,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+move the file docs into folder data/log.txt,mv,synthetic,train
+make a process named music that needs 268 time units,new,synthetic,train
+list all tsaks,ps,synthetic,train
+check inbox of pid 196,recv,synthetic,train
+rm a.txt,rm,synthetic,train
+use riority algorithm,run,synthetic,train
+tell porcess 267 hello,send,synthetic,train
+overview of all services,status,synthetic,train
+make a new fie notes.txt,touch,synthetic,train
+assign 400 kb ram to process 6,alloc,synthetic,train
+show the content of photos,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+copy report.md to data/log.txt,cp,synthetic,train
+run the race locked demo,demo,synthetic,train
+is the printer free,devices,synthetic,train
+i am done,exit,synthetic,train
+give back thee memory of process 419,free,synthetic,train
+show commands,help,synthetic,train
+request printer for process 447,io,synthetic,train
+list io requests,iolog,synthetic,train
+end task 454,kill,synthetic,train
+which resources are locked,locks,synthetic,train
+browse the disk,ls,synthetic,train
+show me the ram,mem,synthetic,train
+how much memory is free,memstats,synthetic,train
+add a directory name dphotos,mkdir,synthetic,train
+show message log,msgs,synthetic,train
+mv photos photos,mv,synthetic,train
+new process music burst 75,new,synthetic,train
+display the process table,ps,synthetic,train
+recv 22,recv,synthetic,train
+remove file data/log.txt,rm,synthetic,train
+run the scheduler,run,synthetic,train
+send 3 238 helo,send,synthetic,train
+status,status,synthetic,train
+new empty file report.md,touch,synthetic,train
+allocate 104 kb to process 3,alloc,synthetic,train
+ca docs,cat,synthetic,train
+benchmark the schedulers,compare,synthetic,train
+make a copy of docs called data/llog.txt,cp,synthetic,train
+run the deadlock prevented demo,demo,synthetic,train
+device status,devices,synthetic,train
+bye,exit,synthetic,train
+release memory for pid 240,free,synthetic,train
+what can i do,help,synthetic,train
+request printer for process 8,io,synthetic,train
+io log,iolog,synthetic,train
+terminate pid 292,kill,synthetic,train
+which resources are lockeed,locks,synthetic,train
+show files in notes.txt,ls,synthetic,train
+display the memory layout,mem,synthetic,train
+memory usage,memstats,synthetic,train
+mkdir report.md,mkdir,synthetic,train
+message history,msgs,synthetic,train
+relocate a.txt to photos,mv,synthetic,train
+start a new process compiler,new,synthetic,train
+list all tasks,ps,synthetic,train
+recv 450,recv,synthetic,train
+rm notes.txt,rm,synthetic,train
+run round robin with quantum 406,run,synthetic,train
+tell proces 215 hello,send,synthetic,train
+how is the system doing,status,synthetic,train
+new empty file notes.txt,touch,synthetic,train
+alloc 5 200,alloc,synthetic,train
+print file report.md,cat,synthetic,train
+compare all scheduling algorithms,compare,synthetic,train
+duplicate notes.txt as data/log.txt,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+exit,exit,synthetic,train
+deallocate process 18,free,synthetic,train
+list commands,help,synthetic,train
+io 150 disk,io,synthetic,train
+io wait times,iolog,synthetic,train
+end task 178,kill,synthetic,train
+lock sttaus,locks,synthetic,train
+list the folder notes.txt,ls,synthetic,train
+view memory blocks,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+new folder called report.md,mkdir,synthetic,train
+show message log,msgs,synthetic,train
+move the file data/log.txt into folder notes.txt,mv,synthetic,train
+start a new process browser,new,synthetic,train
+display the process table,ps,synthetic,train
+recv 273,recv,synthetic,train
+erase data/log.txt,rm,synthetic,train
+execute sjf scheduling,run,synthetic,train
+send a message from 7 to 381,send,synthetic,train
+show the dashboard,status,synthetic,train
+make a new file data/log.txt,touch,synthetic,train
+alocate 430 kb to process 6,alloc,synthetic,train
+print filedata/log.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+cp data/log.txt a.txt,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+show devices,devices,synthetic,train
+quit,exit,synthetic,train
+free memory of process 207,free,synthetic,train
+what can i do,help,synthetic,train
+request printer for process 472,io,synthetic,train
+device request log,iolog,synthetic,train
+terminate pid 54,kill,synthetic,train
+sync status,locks,synthetic,train
+list the folder docs,ls,synthetic,train
+show memory,mem,synthetic,train
+memory statitsics,memstats,synthetic,train
+mkdir notes.txt,mkdir,synthetic,train
+list all ip messages,msgs,synthetic,train
+move report.md to report.md,mv,synthetic,train
+add process music 390,new,synthetic,train
+show me all the processes,ps,synthetic,train
+receive messages for process 359,recv,synthetic,train
+delete notes.ttx,rm,synthetic,train
+run the scheduler,run,synthetic,train
+tell process 388 hello,send,synthetic,train
+show the dashboard,status,synthetic,train
+create file data/log.txt,touch,synthetic,train
+assign 382 kb ram to process 4,alloc,synthetic,train
+display what is inside data/log.txt,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+cp notes.txt notes.txt,cp,synthetic,train
+shwo readers writers,demo,synthetic,train
+show devices,devices,synthetic,train
+bye,exit,synthetic,train
+free meomry of process 84,free,synthetic,train
+how do i use this,help,synthetic,train
+io 456 disk,io,synthetic,train
+list io reqquests,iolog,synthetic,train
+kill 418,kill,synthetic,train
+lock status,locks,synthetic,train
+dir,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory stats,memstats,synthetic,train
+new folder called a.txt,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+move docs to a.txt,mv,synthetic,train
+nwe process browser burst 38,new,synthetic,train
+whch processes exist,ps,synthetic,train
+receive messages for process 138,recv,synthetic,train
+rm dat/alog.txt,rm,synthetic,train
+tsart scheduling with sjf,run,synthetic,train
+send a message from 7 to 340,send,synthetic,train
+status,status,synthetic,train
+touch rport.md,touch,synthetic,train
+alloc 6 480,alloc,synthetic,train
+print file notes.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+make a copy of report.m dcalled photos,cp,synthetic,train
+run the deadlock prevented demo,demo,synthetic,train
+list io devices,devices,synthetic,train
+close the coonsole,exit,synthetic,train
+ree 359,free,synthetic,train
+how do i use this,help,synthetic,train
+use the printer with pid 13,io,synthetic,train
+io wait times,iolog,synthetic,train
+stop process 139,kill,synthetic,train
+show locks,locks,synthetic,train
+browset he disk,ls,synthetic,train
+show memoy,mem,synthetic,train
+sho wfragmentation,memstats,synthetic,train
+create directory docs,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+move the file docs into folder report.md,mv,synthetic,train
+new process shell burst 441,new,synthetic,train
+list processes,ps,synthetic,train
+receive messages for process 228,recv,synthetic,train
+remove file data/log.tt,rm,synthetic,train
+run round robin iwth quantum 340,run,synthetic,train
+tell process 316 hello,send,synthetic,train
+show the dashboard,status,synthetic,train
+touch photos,touch,synthetic,train
+assign 495 kb ram to process 4,alloc,synthetic,train
+display what is inside notes.txt,cat,synthetic,train
+compare aalgorithms,compare,synthetic,train
+cp notes.txt notes.txt,cp,synthetic,train
+shw readers writers,demo,synthetic,train
+device status,devices,synthetic,train
+i am done,exit,synthetic,train
+free 430,free,synthetic,train
+how do i use this,help,synthetic,train
+io 319 diks,io,synthetic,train
+io log,iolog,synthetic,train
+kill process 16,kill,synthetic,train
+syn status,locks,synthetic,train
+list the folder a.txt,ls,synthetic,train
+memory map,mem,synthetic,train
+memory usage,memstats,synthetic,train
+new folder called notes.txt,mkdir,synthetic,train
+show message log,msgs,synthetic,train
+move the file a.ttx into folder data/log.txt,mv,synthetic,train
+creatte a process called browser with burst 440,new,synthetic,train
+process list,ps,synthetic,train
+receive messages for process 17,recv,synthetic,train
+get rid of the file docs,rm,synthetic,train
+tell  process 243 hello,send,synthetic,train
+system status,status,synthetic,train
+touch odcs,touch,synthetic,train
+allocate 442 kb to process 4,alloc,synthetic,train
+show the content of a.txt,cat,synthetic,train
+which scheduling algorithm is best,compare,synthetic,train
+copy a.txt to a.txt,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+device status,devices,synthetic,train
+leave,exit,synthetic,train
+free memory of process 52,free,synthetic,train
+how do i use this,help,synthetic,train
+process 327 wants the keyboard,io,synthetic,train
+i log,iolog,synthetic,train
+end task 186,kill,synthetic,train
+woh holds the locks,locks,synthetic,train
+list the older report.md,ls,synthetic,train
+how is memory laid out,mem,synthetic,train
+show fragmentation,memstats,synthetic,train
+create directory data/log.txt,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+relocate a.txt to docs,mv,synthetic,train
+create a process called game withb urst 48,new,synthetic,train
+show me all the processes,ps,synthetic,train
+get the next message for process 364,recv,synthetic,train
+deleete photos,rm,synthetic,train
+simulate cpu scheduling,run,synthetic,train
+message porcess 83 from 4,send,synthetic,train
+how is the system ddoing,status,synthetic,train
+touch notes.txt,touch,synthetic,train
+give process 7 376 kb of memmory,alloc,synthetic,train
+print file report.md,cat,synthetic,train
+benchmark the schedulers,compare,synthetic,train
+copy a.txt to photos,cp,synthetic,train
+show a deadlcok,demo,synthetic,train
+list io devices,devices,synthetic,train
+leave,exit,synthetic,train
+give back the memory of process 403,free,synthetic,train
+sho wcommands,help,synthetic,train
+io 76 disk,io,synthetic,train
+io llog,iolog,synthetic,train
+tsop process 217,kill,synthetic,train
+show locks,locks,synthetic,train
+list files,ls,synthetic,train
+display the memory layout,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+new folder called data/log.txt,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+relocate photos to photos,mv,synthetic,train
+create a process called compiler with burst 433,new,synthetic,train
+displayy the process table,ps,synthetic,train
+get the next message ofr process 421,recv,synthetic,train
+get rid of the file a.txt,rm,synthetic,train
+rnu rr,run,synthetic,train
+tell process 142 hello,send,synthetic,train
+health check,status,synthetic,train
+make a new file data/log.txt,touch,synthetic,train
+give process 6 234 kb of memory,alloc,synthetic,train
+read file data/log.txt,cat,synthetic,train
+bnechmark the schedulers,compare,synthetic,train
+make a coopy of notes.txt called photos,cp,synthetic,train
+run the race locked demo,demo,synthetic,train
+device status,devices,synthetic,train
+leaev,exit,synthetic,train
+deallocate process 247,free,synthetic,train
+how do i use this,help,synthetic,train
+send pid 255 to the disk,io,synthetic,train
+show io history,iolog,synthetic,train
+terminate pid 105,kill,synthetic,train
+lock status,locks,synthetic,train
+dir,ls,synthetic,train
+sohw memory,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+mkdir photos,mkdir,synthetic,train
+message history,msgs,synthetic,train
+move the file photos into folder notes.txt,mv,synthetic,train
+create a process called music with burst 425,new,synthetic,train
+ps,ps,synthetic,train
+check inbox of pid4 71,recv,synthetic,train
+remove file data/log.txt,rm,synthetic,train
+run the scheduler,run,synthetic,train
+message process 124 from 2,send,synthetic,train
+systme status,status,synthetic,train
+make a new file photos,touch,synthetic,train
+reserve 126 memory for pid 3,alloc,synthetic,train
+read file notes.txt,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+cp docs photos,cp,synthetic,train
+runn the race demo,demo,synthetic,train
+which devices  are busy,devices,synthetic,train
+close the console,exit,synthetic,train
+free memory of process 196,free,synthetic,train
+list cmomands,help,synthetic,train
+request printer for process 358,io,synthetic,train
+show io history,iolog,synthetic,train
+stop proces 365,kill,synthetic,train
+who holsd the locks,locks,synthetic,train
+show files in a.txt,ls,synthetic,train
+how is memory laid out,mem,synthetic,train
+how much memory is free,memstats,synthetic,train
+add  a directory named photos,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+move the file notes.txt into folder a.txt,mv,synthetic,train
+start a new process shell,new,synthetic,train
+show me all the processes,ps,synthetic,train
+receive messages for process 140,recv,synthetic,train
+get rid of the file a.txt,rm,synthetic,train
+schedule te processes using rr,run,synthetic,train
+tell proecss 148 hello,send,synthetic,train
+healthh check,status,synthetic,train
+create file data/log.txt,touch,synthetic,train
+alloc 1 195,alloc,synthetic,train
+pritn file notes.txt,cat,synthetic,train
+compare all scheduling algorithms,compare,synthetic,train
+copy the file notes.txt into docs,cp,synthetic,train
+demo producer consmuer,demo,synthetic,train
+is the printer free,devices,synthetic,train
+exit,exit,synthetic,train
+give back the memory of process 490,free,synthetic,train
+what can i do,help,synthetic,train
+send pid 234 to he keyboard,io,synthetic,train
+io log,iolog,synthetic,train
+end task 289,kill,synthetic,train
+which resources are locked,locks,synthetic,train
+list the folder docs,ls,synthetic,train
+display the emmory layout,mem,synthetic,train
+how much memory is free,memstats,synthetic,train
+mkdir docs,mkdir,synthetic,train
+message history,msgs,synthetic,train
+put a.txt in a.txt,mv,synthetic,train
+spawn process shell with burst time 427,new,synthetic,train
+process list,ps,synthetic,train
+receive messages fo rprocess 304,recv,synthetic,train
+erase docs,rm,synthetic,train
+run thhe scheduler,run,synthetic,train
+message process 344 from 5,send,synthetic,train
+show the dashboard,status,synthetic,train
+new empty file photos,touch,synthetic,train
+alloc 5 144,alloc,synthetic,train
+read file a.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+make a copy of report.md called docs,cp,synthetic,train
+show a deadlock,demo,synthetic,train
+is the printer free,devices,synthetic,train
+bye,exit,synthetic,train
+free 150,free,synthetic,train
+what cn i do,help,synthetic,train
+process 77 wants the printer,io,synthetic,train
+show io history,iolog,synthetic,train
+destroy process number 292,kill,synthetic,train
+which resources are locked,locks,synthetic,train
+shw files in notes.txt,ls,synthetic,train
+memory map,mem,synthetic,train
+memory usage,memstats,synthetic,train
+mkdir docs,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+put report.mdin data/log.txt,mv,synthetic,train
+new process music burst 339,new,synthetic,train
+list processes,ps,synthetic,train
+recvv 241,recv,synthetic,train
+delete report.md,rm,synthetic,train
+simulate cpu scheduling,run,synthetic,train
+send hello tto pid 353,send,synthetic,train
+system status,status,synthetic,train
+make a new file notes.txt,touch,synthetic,train
+reserve 202 memory for pid 9,alloc,synthetic,train
+read file data/log.txt,cat,synthetic,train
+benchmark the sschedulers,compare,synthetic,train
+duplicate notes.txt as notes.txt,cp,synthetic,train
+run the  race demo,demo,synthetic,train
+show dvices,devices,synthetic,train
+bye,exit,synthetic,train
+deallocatte process 157,free,synthetic,train
+how do i use this,help,synthetic,train
+send pid 141 to the disk,io,synthetic,train
+list io requests,iolog,synthetic,train
+end task 141,kill,synthetic,train
+who hods the locks,locks,synthetic,train
+browse the disk,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memorry statistics,memstats,synthetic,train
+create directory notes.txt,mkdir,synthetic,train
+message history,msgs,synthetic,train
+mv docs docs,mv,synthetic,train
+add process music 173,new,synthetic,train
+process list,ps,synthetic,train
+recv 195,recv,synthetic,train
+remove file notes.txt,rm,synthetic,train
+run sjf,run,synthetic,train
+send a messaeg from 1 to 392,send,synthetic,train
+overview of all services,status,synthetic,train
+make a new file a.txt,touch,synthetic,train
+give proess 2 260 kb of memory,alloc,synthetic,train
+print file report.md,cat,synthetic,train
+compare alggorithms,compare,synthetic,train
+mkae a copy of docs called notes.txt,cp,synthetic,train
+simulate a race condition,demo,synthetic,train
+device status,devices,synthetic,train
+xit,exit,synthetic,train
+deallocate prrocess 358,free,synthetic,train
+show commadns,help,synthetic,train
+use the keyboard with pid 375,io,synthetic,train
+list io requests,iolog,synthetic,train
+killl 180,kill,synthetic,train
+who holds the locks,locks,synthetic,train
+show files in photos,ls,synthetic,train
+mem,mem,synthetic,train
+how much memory is free,memstats,synthetic,train
+add a director ynamed docs,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+mv data/log.txt photos,mv,synthetic,train
+new process game burst 195,new,synthetic,train
+which processes exist,ps,synthetic,train
+receive messages for process 445,recv,synthetic,train
+remove file photos,rm,synthetic,train
+use sjf algorithm,run,synthetic,train
+send 1 356 hello,send,synthetic,train
+health check,status,synthetic,train
+touch nootes.txt,touch,synthetic,train
+allocate 448 kb toprocess 7,alloc,synthetic,train
+display wat is inside a.txt,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+copy the file reort.md into notes.txt,cp,synthetic,train
+run the race locked demo,demo,synthetic,train
+is the printer free,devices,synthetic,train
+eit,exit,synthetic,train
+release memory for pid 468,free,synthetic,train
+help,help,synthetic,train
+use the printer with pid 211,io,synthetic,train
+show io history,iolog,synthetic,train
+destroy process number 22,kill,synthetic,train
+sync status,locks,synthetic,train
+show directory contents,ls,synthetic,train
+how is memory laid out,mem,synthetic,train
+mmeory usage,memstats,synthetic,train
+make a foldder docs,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+move the file a.txt into folder docs,mv,synthetic,train
+add proces browser 485,new,synthetic,train
+what processes are running,ps,synthetic,train
+check inbox of pid 7,recv,synthetic,train
+remove file docs,rm,synthetic,train
+simulate cpu scheduling,run,synthetic,train
+message process 255 from 4,send,synthetic,train
+how is the system doing,status,synthetic,train
+touch data/log.txt,touch,synthetic,train
+alloc 4 374,alloc,synthetic,train
+display what is inside report.md,cat,synthetic,train
+compare all scheduling algorithms,compare,synthetic,train
+duplicate a.txt as photos,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+show devices,devices,synthetic,train
+leave,exit,synthetic,train
+give back the memory of process 397,free,synthetic,train
+show commands,help,synthetic,train
+io 18 disk,io,synthetic,train
+list io equests,iolog,synthetic,train
+kill2 4,kill,synthetic,train
+show locks,locks,synthetic,train
+browse teh disk,ls,synthetic,train
+show me the rram,mem,synthetic,train
+memory statitics,memstats,synthetic,train
+new folder called data/log.xt,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+move data/log.txt to report.md,mv,synthetic,train
+make a processs named compiler that needs 470 time units,new,synthetic,train
+show me all te processes,ps,synthetic,train
+receive messages for process 223,recv,synthetic,train
+delete report.md,rm,synthetic,train
+schedule the processes using sjf,run,synthetic,train
+mesage process 292 from 2,send,synthetic,train
+system status,status,synthetic,train
+new empty file a.txt,touch,synthetic,train
+assign 238 kb ram to process 8,alloc,synthetic,train
+cat notes.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+copy the file report.md into data/log.txt,cp,synthetic,train
+simulatea race condition,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+quit,exit,synthetic,train
+release memory for pid 446,free,synthetic,train
+i need hellp,help,synthetic,train
+use the printer with pid 469,io,synthetic,train
+deviice request log,iolog,synthetic,train
+kill 226,kill,synthetic,train
+who holds the  locks,locks,synthetic,train
+show filess in notes.txt,ls,synthetic,train
+how is memory laid out,mem,synthetic,train
+meomry usage,memstats,synthetic,train
+create directory report.md,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+mv report.md data/lo.txt,mv,synthetic,train
+start a enw process game,new,synthetic,train
+show me all the processes,ps,synthetic,train
+check inbox of pid 347,recv,synthetic,train
+delete ntes.txt,rm,synthetic,train
+use  rr algorithm,run,synthetic,train
+send 6 488 hello,send,synthetic,train
+status,status,synthetic,train
+touch photos,touch,synthetic,train
+allocate 284 kb to procss 3,alloc,synthetic,train
+print file a.txt,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+cp docs data/lgo.txt,cp,synthetic,train
+simulate a race condition,demo,synthetic,train
+is the printer free,devices,synthetic,train
+leave,exit,synthetic,train
+deallocate process 10,free,synthetic,train
+what ca i do,help,synthetic,train
+request printer for process 174,io,synthetic,train
+list io requests,iolog,synthetic,train
+terminate pid 71,kill,synthetic,train
+show locks,locks,synthetic,train
+show files in photos,ls,synthetic,train
+view memory blocks,mem,synthetic,train
+memory usage,memstats,synthetic,train
+create directory a.txt,mkdir,synthetic,train
+show message log,msgs,synthetic,train
+put photosin photos,mv,synthetic,train
+start a new process game,new,synthetic,train
+which processes exist,ps,synthetic,train
+receive messages for process 228,recv,synthetic,train
+erase notes.txt,rm,synthetic,train
+run round robin with quantum 471,run,synthetic,train
+message process 29 from 1,send,synthetic,train
+show the dsahboard,status,synthetic,train
+create file docs,touch,synthetic,train
+allocate 169 kb to process 1,alloc,synthetic,train
+show the content of docs,cat,synthetic,train
+which scheduling algoithm is best,compare,synthetic,train
+copy the file a.txxt into photos,cp,synthetic,train
+siimulate a race condition,demo,synthetic,train
+show devices,devices,synthetic,train
+exit,exit,synthetic,train
+free 497,free,synthetic,train
+show commands,help,synthetic,train
+request printer for process 75,io,synthetic,train
+io log,iolog,synthetic,train
+destroy proces number 452,kill,synthetic,train
+who holsd the locks,locks,synthetic,train
+browse the disk,ls,synthetic,train
+show memry,mem,synthetic,train
+memory stats,memstats,synthetic,train
+new folder called docs,mkdir,synthetic,train
+list all ipc messages,msgs,synthetic,train
+mv report.md data/log.txt,mv,synthetic,train
+new process game burst 105,new,synthetic,train
+which processes exist,ps,synthetic,train
+receive messages for process 270,recv,synthetic,train
+remove fiel notes.txt,rm,synthetic,train
+run rr,run,synthetic,train
+send hello to pid 359,send,synthetic,train
+shw the dashboard,status,synthetic,train
+creeate file photos,touch,synthetic,train
+assign 490 kb ra to process 4,alloc,synthetic,train
+display what is inside photos,cat,synthetic,train
+compare all scheduling algorithsm,compare,synthetic,train
+duplicate a.txt as report.md,cp,synthetic,train
+show a deadlock,demo,synthetic,train
+is  the printer free,devices,synthetic,train
+i am dne,exit,synthetic,train
+free 138,free,synthetic,train
+list commands,help,synthetic,train
+sen dpid 341 to the keyboard,io,synthetic,train
+show io history,iolog,synthetic,train
+kil 248,kill,synthetic,train
+who holds the locks,locks,synthetic,train
+list files,ls,synthetic,train
+display the memory llayout,mem,synthetic,train
+show fragmentation,memstats,synthetic,train
+mkdir notes.txt,mkdir,synthetic,train
+list all ipc mesasges,msgs,synthetic,train
+mv photos photos,mv,synthetic,train
+strt a new process compiler,new,synthetic,train
+process list,ps,synthetic,train
+receive messages fr process 14,recv,synthetic,train
+get rid of the file photos,rm,synthetic,train
+schedule the processes usng sjf,run,synthetic,train
+send 8 221 hello,send,synthetic,train
+show the dashboard,status,synthetic,train
+create file data/log.txt,touch,synthetic,train
+give process 2 153 kb of memory,alloc,synthetic,train
+show the content of data/log.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+copy the file docs into docs,cp,synthetic,train
+show a deadlock,demo,synthetic,train
+device status,devices,synthetic,train
+bye,exit,synthetic,train
+give back the memory of process 458,free,synthetic,train
+ehlp,help,synthetic,train
+request printer for process 183,io,synthetic,train
+io waittimes,iolog,synthetic,train
+stop process 4,kill,synthetic,train
+which resources are locked,locks,synthetic,train
+show files in reprt.md,ls,synthetic,train
+memory map,mem,synthetic,train
+how much memor is free,memstats,synthetic,train
+add a directory named docs,mkdir,synthetic,train
+show emssage log,msgs,synthetic,train
+move a.txt to notes.txt,mv,synthetic,train
+new processs editor burst 277,new,synthetic,train
+list processes,ps,synthetic,train
+receive messages for process 497,recv,synthetic,train
+remove file data/log.txt,rm,synthetic,train
+run sjf,run,synthetic,train
+send 1 288 hello,send,synthetic,train
+stattus,status,synthetic,train
+new empty file data/log.txt,touch,synthetic,train
+give process 7 348kb of memory,alloc,synthetic,train
+print file docs,cat,synthetic,train
+benchmark the schedulers,compare,synthetic,train
+copy the file reportt.md into docs,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+whiich devices are busy,devices,synthetic,train
+close the console,exit,synthetic,train
+give back the memory of process 251,free,synthetic,train
+hhelp,help,synthetic,train
+send pid 244 to the printer,io,synthetic,train
+device request log,iolog,synthetic,train
+kill process 177,kill,synthetic,train
+show locks,locks,synthetic,train
+ls,ls,synthetic,train
+view memory blocks,mem,synthetic,train
+memory stats,memstats,synthetic,train
+add a directory named data/log.txt,mkdir,synthetic,train
+what messages wre sent,msgs,synthetic,train
+relocate notes.xtt to a.txt,mv,synthetic,train
+make a process named compiler htat needs 25 time units,new,synthetic,train
+what processes are running,ps,synthetic,train
+get the next message for process 336,recv,synthetic,train
+rm a.txt,rm,synthetic,train
+execute rr scheduling,run,synthetic,train
+sennd hello to pid 352,send,synthetic,train
+system status,status,synthetic,train
+make a new file notes.txt,touch,synthetic,train
+allocate 490 kb to process 8,alloc,synthetic,train
+cat report.md,cat,synthetic,train
+which scheduling algorithm is best,compare,synthetic,train
+copy pohtos to a.txt,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+device status,devices,synthetic,train
+i am done,exit,synthetic,train
+free memory of process 297,free,synthetic,train
+how do i use this,help,synthetic,train
+io 75 disk,io,synthetic,train
+show iohistory,iolog,synthetic,train
+destroy process number 215,kill,synthetic,train
+which resources are locked,locks,synthetic,train
+show files in dcs,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+add a directory named docs,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+pu report.md in a.txt,mv,synthetic,train
+make a process named game that needs 191 time units,new,synthetic,train
+show me all the processes,ps,synthetic,train
+check inbox of pi 316,recv,synthetic,train
+rm report.md,rm,synthetic,train
+run the scheduleer,run,synthetic,train
+send 3 193 hello,send,synthetic,train
+status,status,synthetic,train
+new empty file report.md,touch,synthetic,train
+assign 449 kb ram to rpocess 6,alloc,synthetic,train
+prnit file docs,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+make a copy of report.md called notes.txt,cp,synthetic,train
+show readers writers,demo,synthetic,train
+list io devices,devices,synthetic,train
+leave,exit,synthetic,train
+release memoryy for pid 272,free,synthetic,train
+list commands,help,synthetic,train
+io 46 disk,io,synthetic,train
+device request log,iolog,synthetic,train
+stop process 95,kill,synthetic,train
+show locks,locks,synthetic,train
+what files are there,ls,synthetic,train
+show meory,mem,synthetic,train
+memory sttaistics,memstats,synthetic,train
+make a foolder docs,mkdir,synthetic,train
+list all ipc mesasges,msgs,synthetic,train
+put a.txt in data/log.txt,mv,synthetic,train
+spawn process compiler wit hburst time 271,new,synthetic,train
+what processes are running,ps,synthetic,train
+read messages of 136,recv,synthetic,train
+remove file photos,rm,synthetic,train
+schdeule the processes using sjf,run,synthetic,train
+message process 161 from  2,send,synthetic,train
+sttaus,status,synthetic,train
+touch data/log.txt,touch,synthetic,train
+give process 6 45 kb of memory,alloc,synthetic,train
+print file docs,cat,synthetic,train
+which scheduling algorithm is best,compare,synthetic,train
+copy data/log.ttxt to photos,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+show devices,devices,synthetic,train
+exit,exit,synthetic,train
+free memory of process 412,free,synthetic,train
+show commands,help,synthetic,train
+send pid 111 to the ddisk,io,synthetic,train
+show io history,iolog,synthetic,train
+kill process 147,kill,synthetic,train
+lock status,locks,synthetic,train
+list files,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory stats,memstats,synthetic,train
+make a folder report.dm,mkdir,synthetic,train
+list all ipc messages,msgs,synthetic,train
+put data/log.txt in a.txt,mv,synthetic,train
+make a process named broowser that needs 498 time units,new,synthetic,train
+process list,ps,synthetic,train
+recv 276,recv,synthetic,train
+delete photos,rm,synthetic,train
+execute fcfs scheduling,run,synthetic,train
+send hello to pid 350,send,synthetic,train
+oevrview of all services,status,synthetic,train
+make a new file notes.txt,touch,synthetic,train
+give process 8 345 kb of memory,alloc,synthetic,train
+print file data/log.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+cp photos data/log.txt,cp,synthetic,train
+show reaers writers,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+leave,exit,synthetic,train
+release memory for pid 356,free,synthetic,train
+i nee help,help,synthetic,train
+io 3411 disk,io,synthetic,train
+io log,iolog,synthetic,train
+kill 1,kill,synthetic,train
+whho holds the locks,locks,synthetic,train
+lits files,ls,synthetic,train
+dispplay the memory layout,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+mkdir nottes.txt,mkdir,synthetic,train
+show message llog,msgs,synthetic,train
+move the file photos into folder report.md,mv,synthetic,train
+add process browser 494,new,synthetic,train
+ps,ps,synthetic,train
+get the next message for process 111,recv,synthetic,train
+rm data/llog.txt,rm,synthetic,train
+schedule the processes ussing sjf,run,synthetic,train
+send hello  to pid 131,send,synthetic,train
+status,status,synthetic,train
+create file data/log.txt,touch,synthetic,train
+alloc 6 363,alloc,synthetic,train
+cat notes.txt,cat,synthetic,train
+which scheduling algorithm is best,compare,synthetic,train
+copy a.txt to notees.txt,cp,synthetic,train
+run the producer consumer demo,demo,synthetic,train
+list i odevices,devices,synthetic,train
+cllose the console,exit,synthetic,train
+free 125,free,synthetic,train
+help,help,synthetic,train
+request printer or process 18,io,synthetic,train
+device request log,iolog,synthetic,train
+destroy process number 462,kill,synthetic,train
+who holds the locks,locks,synthetic,train
+browse the disk,ls,synthetic,train
+memory map,mem,synthetic,train
+how muhc ram is used,memstats,synthetic,train
+add a directory named docs,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+put a.txt in notes.txt,mv,synthetic,train
+make a process named shell that needs 99 time units,new,synthetic,train
+list processes,ps,synthetic,train
+rad messages of 285,recv,synthetic,train
+remove file docs,rm,synthetic,train
+simulate cpu scheduling,run,synthetic,train
+send 1 413 hhello,send,synthetic,train
+overview of all services,status,synthetic,train
+new empty file a.txt,touch,synthetic,train
+aloc 1 272,alloc,synthetic,train
+cat a.txt,cat,synthetic,train
+which scheduling algorithm is best,compare,synthetic,train
+copy the file note.txt into data/log.txt,cp,synthetic,train
+simulate a race condition,demo,synthetic,train
+list io devices,devices,synthetic,train
+eixt,exit,synthetic,train
+release memory for pid 236,free,synthetic,train
+what can i do,help,synthetic,train
+erquest printer for process 31,io,synthetic,train
+deice request log,iolog,synthetic,train
+destroy process number 284,kill,synthetic,train
+sync status,locks,synthetic,train
+what files are there,ls,synthetic,train
+how is memory laid ot,mem,synthetic,train
+show fraagmentation,memstats,synthetic,train
+mkdir notes.txt,mkdir,synthetic,train
+list all ipc messages,msgs,synthetic,train
+mv docs a.txt,mv,synthetic,train
+new process music burst 385,new,synthetic,train
+what processes are running,ps,synthetic,train
+read messages oof 423,recv,synthetic,train
+remove file a.txt,rm,synthetic,train
+ruun rr,run,synthetic,train
+tell process 31 hello,send,synthetic,train
+how is the system doing,status,synthetic,train
+create file data/log.txt,touch,synthetic,train
+alloc 1 462,alloc,synthetic,train
+show the content of photos,cat,synthetic,train
+which scheduling algorithm is best,compare,synthetic,train
+duplicate docs as notes.txt,cp,synthetic,train
+demo producer cosumer,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+exit,exit,synthetic,train
+free 412,free,synthetic,train
+ineed help,help,synthetic,train
+process 440 wants hte disk,io,synthetic,train
+list io erquests,iolog,synthetic,train
+destroy process number 444,kill,synthetic,train
+sync status,locks,synthetic,train
+ist the folder report.md,ls,synthetic,train
+mem,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+mkdir data/log.txt,mkdir,synthetic,train
+what messages were sent,msgs,synthetic,train
+mv data/llog.txt a.txt,mv,synthetic,train
+start a new process shell,new,synthetic,train
+list all tasks,ps,synthetic,train
+get the next message for process 294,recv,synthetic,train
+rmove file docs,rm,synthetic,train
+execute srf scheduling,run,synthetic,train
+snd hello to pid 77,send,synthetic,train
+health check,status,synthetic,train
+create file notes.txt,touch,synthetic,train
+reserve 204 memory for pid 5,alloc,synthetic,train
+oppen a.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+cp a.txt a.txt,cp,synthetic,train
+sync demo producer consumer,demo,synthetic,train
+list io devices,devices,synthetic,train
+bye,exit,synthetic,train
+release memory for pid 469,free,synthetic,train
+how do i use this,help,synthetic,train
+request printer for process 420,io,synthetic,train
+show io history,iolog,synthetic,train
+edstroy process number 110,kill,synthetic,train
+who holds the loks,locks,synthetic,train
+list the folder ocs,ls,synthetic,train
+how is memory laid out,mem,synthetic,train
+mmeory stats,memstats,synthetic,train
+create directory docs,mkdir,synthetic,train
+show message log,msgs,synthetic,train
+put a.txt i notes.txt,mv,synthetic,train
+create a process called game with burst 165,new,synthetic,train
+ps,ps,synthetic,train
+receive messages for process 162,recv,synthetic,train
+get rid of the file a.txt,rm,synthetic,train
+schedle the processes using rr,run,synthetic,train
+send hello to pid 143,send,synthetic,train
+healthc heck,status,synthetic,train
+touch report.md,touch,synthetic,train
+assign 60 kb ram to process 2,alloc,synthetic,train
+open docs,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+duplicate report.md as odcs,cp,synthetic,train
+show a deadlock,demo,synthetic,train
+list io devices,devices,synthetic,train
+bye,exit,synthetic,train
+give back the memory of process 432,free,synthetic,train
+how do i use this,help,synthetic,train
+send pid 260 to the keyboard,io,synthetic,train
+io wait times,iolog,synthetic,train
+end task 156,kill,synthetic,train
+lock status,locks,synthetic,train
+ls,ls,synthetic,train
+how is memory laid out,mem,synthetic,train
+memory stats,memstats,synthetic,train
+create directoryd ata/log.txt,mkdir,synthetic,train
+message history,msgs,synthetic,train
+put a.txt in notes.xtt,mv,synthetic,train
+add process editor 177,new,synthetic,train
+what processes are running,ps,synthetic,train
+get the next message for process 6,recv,synthetic,train
+egt rid of the file a.txt,rm,synthetic,train
+run round robin with quantum 111,run,synthetic,train
+send 3214 hello,send,synthetic,train
+healthcheck,status,synthetic,train
+createfile photos,touch,synthetic,train
+alloc 6 453,alloc,synthetic,train
+open pphotos,cat,synthetic,train
+benchmark the shcedulers,compare,synthetic,train
+make a copy of report.md called photos,cp,synthetic,train
+demo producer consumer,demo,synthetic,train
+show devices,devices,synthetic,train
+leave,exit,synthetic,train
+free 554,free,synthetic,train
+help,help,synthetic,train
+process 52 waants the keyboard,io,synthetic,train
+io log,iolog,synthetic,train
+destroy process numbe 328,kill,synthetic,train
+lock status,locks,synthetic,train
+what files are there,ls,synthetic,train
+memory map,mem,synthetic,train
+how much ram is used,memstats,synthetic,train
+add a directory named photos,mkdir,synthetic,train
+message history,msgs,synthetic,train
+move potos to report.md,mv,synthetic,train
+spawn process compiler with burst time 324,new,synthetic,train
+show running pograms,ps,synthetic,train
+read messages of 322,recv,synthetic,train
+delete report.md,rm,synthetic,train
+execut err scheduling,run,synthetic,train
+message process 141 from 8,send,synthetic,train
+overview of all services,status,synthetic,train
+new empty fil notes.txt,touch,synthetic,train
+alolc 9 428,alloc,synthetic,train
+print file photos,cat,synthetic,train
+compare all scheduling algorithms,compare,synthetic,train
+make a copy of photos called docs,cp,synthetic,train
+show a deadllock,demo,synthetic,train
+show devices,devices,synthetic,train
+eave,exit,synthetic,train
+release memory for pid 471,free,synthetic,train
+i need  help,help,synthetic,train
+io 158 disk,io,synthetic,train
+list io requests,iolog,synthetic,train
+end tak 415,kill,synthetic,train
+locck status,locks,synthetic,train
+show directory contents,ls,synthetic,train
+show me the ram,mem,synthetic,train
+memory statistics,memstats,synthetic,train
+new folder called report.md,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+relocate report.md to a.txt,mv,synthetic,train
+create a process called music  with burst 384,new,synthetic,train
+list all tasks,ps,synthetic,train
+check inbox of pid 144,recv,synthetic,train
+get rid of the file report.md,rm,synthetic,train
+run round robin,run,synthetic,train
+send 5 332 hello,send,synthetic,train
+overview of all seervices,status,synthetic,train
+touhc notes.txt,touch,synthetic,train
+reserve 227 memory for pid 3,alloc,synthetic,train
+read file eport.md,cat,synthetic,train
+which scheduling algorithm is best,compare,synthetic,train
+duplicate docs as notes.txt,cp,synthetic,train
+show readers writers,demo,synthetic,train
+show deviecs,devices,synthetic,train
+bye,exit,synthetic,train
+free mmemory of process 391,free,synthetic,train
+how do i use this,help,synthetic,train
+use the disk with pid 171,io,synthetic,train
+show io history,iolog,synthetic,train
+destroy processnumber 282,kill,synthetic,train
+sync staus,locks,synthetic,train
+dir,ls,synthetic,train
+show memory,mem,synthetic,train
+memory stats,memstats,synthetic,train
+create directory report.md,mkdir,synthetic,train
+list all ipc messages,msgs,synthetic,train
+relocate a.txt to photos,mv,synthetic,train
+add process music 396,new,synthetic,train
+shwo processes,ps,synthetic,train
+get the next message for process 386,recv,synthetic,train
+rm report.md,rm,synthetic,train
+simulate cpu scheduling,run,synthetic,train
+send a message from 2 t o187,send,synthetic,train
+status,status,synthetic,train
+create file notes.txt,touch,synthetic,train
+give process 4 180 kb of memory,alloc,synthetic,train
+opena.txt,cat,synthetic,train
+compare all scheduling algorthms,compare,synthetic,train
+cop a.txt to photos,cp,synthetic,train
+show a deadlock,demo,synthetic,train
+which devices are busy,devices,synthetic,train
+quit,exit,synthetic,train
+free 417,free,synthetic,train
+heelp,help,synthetic,train
+request printer for process 396,io,synthetic,train
+show io history,iolog,synthetic,train
+kill1 97,kill,synthetic,train
+who holds the locks,locks,synthetic,train
+browse the disk,ls,synthetic,train
+hwo is memory laid out,mem,synthetic,train
+how much ram is used,memstats,synthetic,train
+new folder called data/log.txt,mkdir,synthetic,train
+list all ipc messages,msgs,synthetic,train
+relocate report.md to a.txt,mv,synthetic,train
+make a process named browser that needs 385 time units,new,synthetic,train
+show processes,ps,synthetic,train
+receive messages for process 85,recv,synthetic,train
+get rid of the file notes.txt,rm,synthetic,train
+use sjf algorithm,run,synthetic,train
+send hell to pid 37,send,synthetic,train
+how is the system doing,status,synthetic,train
+touch report.md,touch,synthetic,train
+alloc 4 392,alloc,synthetic,train
+cat notes.txt,cat,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
+copy photos to report.md,cp,synthetic,train
+simulate  race condition,demo,synthetic,train
+is the printer freee,devices,synthetic,train
+i am done,exit,synthetic,train
+release memory for pid 35,free,synthetic,train
+what cn i do,help,synthetic,train
+use the eyboard with pid 497,io,synthetic,train
+device request log,iolog,synthetic,train
+end task 421,kill,synthetic,train
+which rsources are locked,locks,synthetic,train
+list filles,ls,synthetic,train
+how is memory laid out,mem,synthetic,train
+how much memory is free,memstats,synthetic,train
+create directorry report.md,mkdir,synthetic,train
+show message log,msgs,synthetic,train
+move the file docs into folder data/log.txt,mv,synthetic,train
+add process compiler 356,new,synthetic,train
+list all tasks,ps,synthetic,train
+recv 483,recv,synthetic,train
+rm dos,rm,synthetic,train
+run round robin with quantum 306,run,synthetic,train
+sen 2 464 hello,send,synthetic,train
+health check,status,synthetic,train
+touch photos,touch,synthetic,train
+reserve 130 memory for pid 7,alloc,synthetic,train
+open docs,cat,synthetic,train
+benchmark the schedlers,compare,synthetic,train
+duplicate docs as data/log.txt,cp,synthetic,train
+simulate a race condition,demo,synthetic,train
+which devices ae busy,devices,synthetic,train
+bye,exit,synthetic,train
+deallocate process 343,free,synthetic,train
+show commnds,help,synthetic,train
+use the disk with pid 5,io,synthetic,train
+list io requests,iolog,synthetic,train
+terminate pid 28,kill,synthetic,train
+which resources are locked,locks,synthetic,train
+what files are there,ls,synthetic,train
+mem,mem,synthetic,train
+memory stats,memstats,synthetic,train
+create directory notes.txt,mkdir,synthetic,train
+show message log,msgs,synthetic,train
+move the file a.txt into folder a.txt,mv,synthetic,train
+add process editor 156,new,synthetic,train
+ps,ps,synthetic,train
+get the next message for prcoess 297,recv,synthetic,train
+get rid of the file report.md,rm,synthetic,train
+execute rr scheduling,run,synthetic,train
+message proces 453 from 9,send,synthetic,train
+health check,status,synthetic,train
+create file report.md,touch,synthetic,train
+alloc 7 175,alloc,synthetic,train
+display what is inside report.md,cat,synthetic,train
+compare algorithms,compare,synthetic,train
+copy the file notes.txt into report.md,cp,synthetic,train
+simulate a race condition,demo,synthetic,train
+shw devices,devices,synthetic,train
+exit,exit,synthetic,train
+fre e118,free,synthetic,train
+i ned help,help,synthetic,train
+use the printer  with pid 95,io,synthetic,train
+shoow io history,iolog,synthetic,train
+destroy process number 264,kill,synthetic,train
+sync status,locks,synthetic,train
+dir,ls,synthetic,train
+view memory blocks,mem,synthetic,train
+show ragmentation,memstats,synthetic,train
+create directory a.txt,mkdir,synthetic,train
+ipc log,msgs,synthetic,train
+mv report.md report.md,mv,synthetic,train
+add process browser 43,new,synthetic,train
+list processes,ps,synthetic,train
+check inbox of id 55,recv,synthetic,train
+remove file phtos,rm,synthetic,train
+run roundd robin with quantum 393,run,synthetic,train
+send hello to pid 260,send,synthetic,train
+show the dashboard,status,synthetic,train
+rceate file data/log.txt,touch,synthetic,train
+assign  434 kb ram to process 7,alloc,synthetic,train
+read file notes.txt,cat,synthetic,train
+compare all scheduling algorithms,compare,synthetic,train
+copy the file notes.txt into docs,cp,synthetic,train
+show readrs writers,demo,synthetic,train
+is the pritner free,devices,synthetic,train
+i am done,exit,synthetic,train
+free memory of proess 123,free,synthetic,train
+what can i do,help,synthetic,train
+request printer for process 121,io,synthetic,train
+show io history,iolog,synthetic,train
+terminate pidd 25,kill,synthetic,train
+who holds the locks,locks,synthetic,train
+dir,ls,synthetic,train
+mem,mem,synthetic,train
+memory usage,memstats,synthetic,train
+add a directory named photos,mkdir,synthetic,train
+show message log,msgs,synthetic,train
+relocate notes.txt to at.xt,mv,synthetic,train
+make a process named music that needs 401 time units,new,synthetic,train
+show running programs,ps,synthetic,train
+check inbox of pid346,recv,synthetic,train
+delete photos,rm,synthetic,train
+execute roundd robin scheduling,run,synthetic,train
+message proces s289 from 7,send,synthetic,train
+show the dashboard,status,synthetic,train
+ceate file docs,touch,synthetic,train
+allocate 77 kb to process 5,alloc,synthetic,train
+show the contnet of a.txt,cat,synthetic,train
+compare all scheduling algorithms,compare,synthetic,train
+duplicate report.md as data/log.txt,cp,synthetic,train
+show readers writers,demo,synthetic,train
+is the printer free,devices,synthetic,train
+close the console,exit,synthetic,train
+deallocate process 421,free,synthetic,train
+show commands,help,synthetic,train
+io 125 disk,io,synthetic,train
+show io history,iolog,synthetic,train
+kill 477,kill,synthetic,train
+showw locks,locks,synthetic,train
+dir,ls,synthetic,train
+view memory blocks,mem,synthetic,train
+calculte and output amount of cpu load taken by all processes belonging to user 'abc'.,ps,nl2bash,train
+display cumulative cpu usage over 5 seconds.,ps,nl2bash,train
+display info on most cpu-intensive processes once and exit.,ps,nl2bash,train
+display information about number of processes in various states.,ps,nl2bash,train
+display information on cpu usage.,ps,nl2bash,train
+"display process information (batch mode, display once) with full command lines.",ps,nl2bash,train
+"display process information once, adding ""__custom_line_marker"" at the end of each line.",ps,nl2bash,train
+display the percentage of cpu usage allocated to user processes.,ps,nl2bash,train
+display various information about process currently taking the most cpu time.,ps,nl2bash,train
+find the process currently taking the most cpu time.,ps,nl2bash,train
+monitor all processes belonging to user 'abc' in batch mode (not accepting user input) and displaying info each 30 seconds up to 10 times.,ps,nl2bash,train
+monitor all processes whose command contains 'http'.,ps,nl2bash,train
+monitor all processes whose command includes 'java'.,ps,nl2bash,train
+monitor all processes whose command includes 'process-name'.,ps,nl2bash,train
+"monitor process activity, starting with the last remembered ""c"" state reversed: typing ""c"" toggles between using process names or full command lines.",ps,nl2bash,train
+use 'top' to monitor one process.,ps,nl2bash,train
+use 'top' to monitor process 'a.out',ps,nl2bash,train
+"use 'top' to monitor process 'a.out', printing information 100 times.",ps,nl2bash,train
+use 'top' to monitor the newest instance of programname.,ps,nl2bash,train
+use 'top' to monitor the oldest instance of programname.,ps,nl2bash,train
+"send e-mail to ""your_email@domain.com"" with subject ""any subject"" containing process statistics output by the gnu version of 'top'.",ps,nl2bash,train
+display current running kernel's compile-time config file.,cat,nl2bash,train
+"(mac osx specific) collect process information and display only lines containing pattern specified by variable ""app_name"".",ps,nl2bash,train
+(mac osx specific) show the internal memory size used by process whose pid is specified by variable pid.,ps,nl2bash,train
+(mac osx specific) show the private address space used by process whose pid is specified by variable pid.,ps,nl2bash,train
+adjust the timestamp of 'filename' by subtracting 2 hours from it.,touch,nl2bash,train
+adjust the timestamp of file $filename by subtracting 2 hours from it,touch,nl2bash,train
+"change symbolic link ""$f"" into a file",cp,nl2bash,train
+"change the timestamp of symbolic link ""somesymlink"" to current date/time",touch,nl2bash,train
+"check if the file ""somelink"" links to exists",ls,nl2bash,train
+"clean up all zombie processes by sending sigterm signal to their parent process, which requests them to terminate.",kill,nl2bash,train
+"copies 'libgtest_main.so' and 'libgtest.so' to '/usr/lib/', preserving all attributes, and copying symlinks as symlinks, without following in source files.",cp,nl2bash,train
+copies 'src' to 'dest' preserving overwriting the existing files.,cp,nl2bash,train
+copies all files like 'lib*.so' to '~/usr/gtest/lib/' directory.,cp,nl2bash,train
+copies defined file to the target folder without overwriting existing files.,cp,nl2bash,train
+"copies file '/boot/config-`uname -r`' to the  '.config', printing info message and prompting before owerwriting files.",cp,nl2bash,train
+copies files 'src/prog.js' and 'images/icon.jpg' with fully-defined path to '/tmp/package' directory.,cp,nl2bash,train
+"copy file ""exist"" from directory ""/file/that"" to a new file named ""file"" in ""/location/for/new""",cp,nl2bash,train
+"copy file linked to by ""bar.pdf"" to ""bar.pdf""",cp,nl2bash,train
+"copy file linked to by ""file"" to ""file""",cp,nl2bash,train
+"copy file or directory 'gtest' from directory 'include' in current directory to /usr/include, preserving ownerships and permissions.",cp,nl2bash,train
+"copy file or folder linked to by ""file"" to ""file""",cp,nl2bash,train
+"copy src_dir recursively to dest_dir, but without overwriting existing files.",cp,nl2bash,train
+"copy the 3 specified files to /tmp/package, preserving/creating directory structure of each file as specified on command line.",cp,nl2bash,train
+"copy the entire directory tree under t1 to t2, do not create a containing t1 directory in t2.",cp,nl2bash,train
+"copy the executable ""python2.7"" in $path to ""myenv/bin/python""",cp,nl2bash,train
+create a directory named 'alpha_real' in the current directory,mkdir,nl2bash,train
+create all directories in the path specified by variable $javausrlib as super user,mkdir,nl2bash,train
+create all directories in the path specified by variable $tempwork,mkdir,nl2bash,train
+"create an empty file 'last.check' in directory pointed by variable ""log_dir"", with specified timestamp.",touch,nl2bash,train
+"create an empty file (or update timestamp of file) specified by variable ""correctfilepathandname""",touch,nl2bash,train
+create an empty file with a carriage return character in its name.,touch,nl2bash,train
+"create an empty index.html, or update its timestamp if it already exists.",touch,nl2bash,train
+create empty file (or update timestamp to current date/time if file already exists) named with full timestamp (year/month/day/hour/minute/second).,touch,nl2bash,train
+"create intermediate directories ""tmp"" as required and directories real_dir1 and real_dir2",mkdir,nl2bash,train
+"create intermediate directories ""x"" and ""p"" as required and create ""q""",mkdir,nl2bash,train
+create intermediate directories as required and directory  /my/other/path/here,mkdir,nl2bash,train
+create intermediate directories as required and directory /tmp/test/blah/oops/something,mkdir,nl2bash,train
+"create intermediate directories as required and directory project/{lib/ext,bin,src,doc/{html,info,pdf},demo/stat/a}",mkdir,nl2bash,train
+create intermediate directories as required directory{1..3} and subdirectory{1..3} and directories subsubdirectory1 and subsubdirectory2,mkdir,nl2bash,train
+create intermediate directories foo and bar as required and directory foo/bar/baz,mkdir,nl2bash,train
+create intermediate directoriy path2 as required and directories a..z,mkdir,nl2bash,train
+create the directory '.npm-global' in the user's home directory(~).,mkdir,nl2bash,train
+create the directory '.npm-packages' in the user's home directory($home),mkdir,nl2bash,train
+"creates full path with parents, that matches to folder path extracted from $f variable.",mkdir,nl2bash,train
+"cuts off last part from the path $dir, and deletes resulted folder if empty.",rm,nl2bash,train
+"cuts off last two parts from the path $dir, and deletes resulted folder if empty.",rm,nl2bash,train
+delete all .svn subdirectories under current directory,rm,nl2bash,train
+deletes empty folder 'nonsense_dir'.,rm,nl2bash,train
+"display all files in the current directory tree that match ""*foo""",ls,nl2bash,train
+display detailed usage help of the 'cp' (copy) command.,cp,nl2bash,train
+"display file.txt with lines numbered, and page interactively through the result.",cat,nl2bash,train
+"display the content of file ""f"" in home directory if it exists and is executable",cat,nl2bash,train
+"display the contents of ""myfile"" located in the current directory.",cat,nl2bash,train
+"display the contents of /var/log/syslog one page at a time, pausing for user interaction between each.",cat,nl2bash,train
+"display the current directory tree except files or directories starting with ""3rd""",ls,nl2bash,train
+display the entire file system in a tree-like format,ls,nl2bash,train
+duplicate directory tree under /mnt/usr/lib to /usr but creating symlinks to files instead of copying them.,cp,nl2bash,train
+"expand bash array ""myargs"" as arguments to ""mv""",mv,nl2bash,train
+"file 'save_pid.txt' contains a process id, instantly kill this process with sigkill signal.",kill,nl2bash,train
+find all *.foo files under current directory and print their contents,cat,nl2bash,train
+find all files named 'aaa.txt' under current directory tree and display their contents,cat,nl2bash,train
+find and kill a process by name,kill,nl2bash,train
+"find process ""terminal"" displaying the searching process",ps,nl2bash,train
+find the process id of mysql,ps,nl2bash,train
+"finds pids of all running processes, gets executable binary of each process, and prints containing folder of each binary.",ps,nl2bash,train
+finds pids of ssh sessions of all logged in users.,ps,nl2bash,train
+finds binaries names in a list of running processes and prints containing folder of each binary.,ps,nl2bash,train
+finds binaries names in a list of running processes and prints containing folder of first 10 binaries.,ps,nl2bash,train
+force remove all files and folders in the physical current working directory,rm,nl2bash,train
+forcefully remove files *~important-file,rm,nl2bash,train
+forcibly removes ${temp} file.,rm,nl2bash,train
+forcibly removes all files like '*.bak' and '*~',rm,nl2bash,train
+"from another terminal, detach process $pid from its terminal and run it in the background.",kill,nl2bash,train
+get the command line args passed to a running process,ps,nl2bash,train
+get the path of running apache,ps,nl2bash,train
+immediately kill all processes using tcp port 3000 on the system.,kill,nl2bash,train
+immediately terminate all processes whose command or arguments contain 'amarok'.,ps,nl2bash,train
+"immediately terminate all processes whose command or arguments match ""myprocessname""",ps,nl2bash,train
+instantly kill all processes whose command is 'myprocess'.,kill,nl2bash,train
+"interactively page through a list of all processes running on the system - the arrow keys pan around, and the q key quits.",ps,nl2bash,train
+"kill all instances of ""dropbox"" owned by the current user",kill,nl2bash,train
+"kill process named ""python csp_build.py"".",ps,nl2bash,train
+kills all child process and process itself having id 24901.,kill,nl2bash,train
+list pids of children processes,ps,nl2bash,train
+list all *.txt files/directories under /etc,ls,nl2bash,train
+list all files 2 levels deep in the current directory tree,ls,nl2bash,train
+list all files and directories (including hidden) in the current working directory in a long list format sorted by the oldest modification time,ls,nl2bash,train
+list all files and folders in the current working directory,ls,nl2bash,train
+list all files and sub directories including hidden files in the current directory tree,ls,nl2bash,train
+list all processes with detailed information,ps,nl2bash,train
+"list file information of the full path of command ""c++""",ls,nl2bash,train
+list files and directories one level deep in the current directory tree,ls,nl2bash,train
+list files with c-style escape sequences for non-alphanumeric characters,ls,nl2bash,train
+"list the commands in /usr/bin, pausing for user input after each page.",cat,nl2bash,train
+list the full path of each directory in the current working directory,ls,nl2bash,train
+list the full path of each directory under the current working directory,ls,nl2bash,train
+lists all content in a current folder but names like *.c and *.h.,ls,nl2bash,train
+lists all directories in '/home/alice/documents/'.,ls,nl2bash,train
+lists all directories in the current folder.,ls,nl2bash,train
+"lists all files and folders with its content in a current folder, excluding names ending with 'foo'.",ls,nl2bash,train
+"lists all files and folders with its content in a current folder, excluding names starting with 'b'.",ls,nl2bash,train
+lists all files in a '/home/dreftymac/' folder and subfolders without recursion.,ls,nl2bash,train
+lists all files that matches path pattern with wildcards.,ls,nl2bash,train
+lists all subdirectories in current directory with a trailing slash,ls,nl2bash,train
+lists all subdirectories in the current directory,ls,nl2bash,train
+lists content of all subfolder (without recursion) in a current folder.,ls,nl2bash,train
+lists file descriptors of a current process.,ls,nl2bash,train
+lists long format information about file '/bin/echo'.,ls,nl2bash,train
+"make $weeks_to_save+1 directories named ""weekly.n"" where n ranges from 0 to ""$weeks_to_save""",mkdir,nl2bash,train
+"make 3 directories named ""~/labs/lab4a/folder"" followed by a 3 width zero padded number from 0 to 3",mkdir,nl2bash,train
+"make 3 directories named ""~/labs/lab4a/folder"" followed by the number 1, 2, or 3",mkdir,nl2bash,train
+"make 999 folders one inside another where first 998 of them is named as ""folderx"" where x goes from 1 to 998 and the last folder named as ""folder9991000""",mkdir,nl2bash,train
+"make a copy of the entire contents of srcfolder called ""destfolder"", if destfolder exists, the copy will be placed within it.",cp,nl2bash,train
+make directorie(s) 'es/lc_messages' as needed in the current directory,mkdir,nl2bash,train
+make directorie(s) 'es_mx.utf8/lc_messages' as needed in the current directory,mkdir,nl2bash,train
+"make directories ""./es/es_mx.utf8/lc_messages"" as needed and do not error if it exists",mkdir,nl2bash,train
+"make directories ""/tmp/a"", ""/tmp/b"", ""/tmp/c"", and ""/tmp/ dir with spaces""",mkdir,nl2bash,train
+"make directories ""3/foo"", ""3/bar"", and ""3/baz""",mkdir,nl2bash,train
+"make directories ""labs/lab4a/folder1"", ""labs/lab4a/myfolder"", and ""labs/lab4a/foofolder""",mkdir,nl2bash,train
+"make directories ""a"", ""b"", ""c"", ""d"", and ""e""",mkdir,nl2bash,train
+"make directories ""a/b/c"" as needed without causing an error if it exists",mkdir,nl2bash,train
+"make directories ""bravo_dir"" and ""alpha_dir""",mkdir,nl2bash,train
+"make directories ""es/lc_messages"" as needed and do not error if it exists",mkdir,nl2bash,train
+"make directories ""foo"" and ""bar""",mkdir,nl2bash,train
+"make directories ""foo/bar/baz"" as needed and do not cause an error if it exists",mkdir,nl2bash,train
+"make directories ""mnt"" and ""point""",mkdir,nl2bash,train
+"make directories ""~/foo/bar/baz"", ""~/foo/bar/bif"", and ""~/foo/boo/bang"" as needed",mkdir,nl2bash,train
+"make directories and parents as needed to ""${raw_folder}"" and ""${split_folder}""",mkdir,nl2bash,train
+"make directories to ""$2"" as needed",mkdir,nl2bash,train
+"make directories to ""/my/other/path/here"" as needed",mkdir,nl2bash,train
+"make directories to ""/my/other/path/here/"" as needed",mkdir,nl2bash,train
+"make directories to ""/some/path"" as needed",mkdir,nl2bash,train
+"make directories to ""/tmp/test/blah/oops/something"" as needed",mkdir,nl2bash,train
+"make directories to ""directory{1..3}/subdirectory{1..3}/subsubdirectory{1..2}"" as needed",mkdir,nl2bash,train
+"make directories to ""x/p/q"" as needed",mkdir,nl2bash,train
+"make directory ""/cpuset""",mkdir,nl2bash,train
+"make directory ""/data/db""",mkdir,nl2bash,train
+"make directory ""/etc/cron.15sec""",mkdir,nl2bash,train
+"make directory ""/etc/cron.5minute""",mkdir,nl2bash,train
+"make directory ""/etc/cron.minute""",mkdir,nl2bash,train
+"make directory ""/path/to/destination""",mkdir,nl2bash,train
+"make directory ""/tmp/foo""",mkdir,nl2bash,train
+"make directory ""/tmp/googletestmock""",mkdir,nl2bash,train
+"make directory ""testproject""",mkdir,nl2bash,train
+"make directory ""aaa""",mkdir,nl2bash,train
+"make directory ""aaa/bbb""",mkdir,nl2bash,train
+"make directory ""destdir""",mkdir,nl2bash,train
+"make directory ""dir"" and do not cause an error if it exists",mkdir,nl2bash,train
+"make directory ""dir1""",mkdir,nl2bash,train
+"make directory ""dirname"" with permissions set to 777",mkdir,nl2bash,train
+"make directory ""foo""",mkdir,nl2bash,train
+"make directory ""foo"" and do not cause an error if it exists",mkdir,nl2bash,train
+"make directory ""mybuild""",mkdir,nl2bash,train
+"make directory ""new_dir""",mkdir,nl2bash,train
+"make directory ""temp""",mkdir,nl2bash,train
+"make directory ""testexpress""",mkdir,nl2bash,train
+"make directory ""~/log""",mkdir,nl2bash,train
+"make directory ""~/practice""",mkdir,nl2bash,train
+"make directory ""~/public_html""",mkdir,nl2bash,train
+"make directory ""~/temp""",mkdir,nl2bash,train
+"make directory and parents as needed for the directory name of file ""$f""",mkdir,nl2bash,train
+"make directory and parents as needed to ""$finalpath""",mkdir,nl2bash,train
+"make directory and parents as needed to ""~/temp/bluecove/target/""",mkdir,nl2bash,train
+make directory expanded by $dir variable,mkdir,nl2bash,train
+"make directory named in variable ""archive"" with "".tar*"" stripped from the end",mkdir,nl2bash,train
+"make hidden directory "".hiddendir""",mkdir,nl2bash,train
+"make sure the file "".bash_profile"" exists in current directory, update its timestamp to current date/time.",touch,nl2bash,train
+"monitor 3 specific process ids: 18884, 18892, and 18919 (gnu specific)",ps,nl2bash,train
+"move ""$phantom_js"" to ""/usr/local/share"" directory",mv,nl2bash,train
+"move ""/usr/bin/openssl"" to directory ""/root/""",mv,nl2bash,train
+"move ""caniwrite"" without clobbering into ""/usr/local/bin""",mv,nl2bash,train
+"move ""file.txt"" to docker container ""$container_id"" in path ""/var/lib/docker/devicemapper/mnt/$container_id/rootfs/root/file.txt""",mv,nl2bash,train
+"move ""file.txt"" to docker container ""$countainer_id"" in path ""/var/lib/docker/aufs/mnt/$container_id/rootfs/root/file.txt""",mv,nl2bash,train
+"move ""file1"", ""file2"", ""..."" to ""target"" directory",mv,nl2bash,train
+"move ""phantomjs-1.8.1-linux-x86_64.tar.bz2"" to ""/usr/local/share/"" directory",mv,nl2bash,train
+"move all files and directories in the current directory to ""/foo""",mv,nl2bash,train
+"move all files and directories in the current directory to ""/tmp/blah/""",mv,nl2bash,train
+"move all files and directories in the current directory to ""somewhere/""",mv,nl2bash,train
+"move all files and directories matching ""*.boo"" in the current directory to ""subdir""",mv,nl2bash,train
+"move all files and directories not starting with ""l"" in ""/mnt/usbdisk"" to ""/home/user/stuff/.""",mv,nl2bash,train
+"move all files excluding hidden files in ""/path/subfolder/"" to ""/path/""",mv,nl2bash,train
+"move all files including hidden files and excluding "".."" in ""/path/subfolder/"" to ""/path/""",mv,nl2bash,train
+"move all files including hidden files in ""/path/subfolder/"" to ""/path/""",mv,nl2bash,train
+"move all files not matching ""tux.png"" in ""~/linux/old"" to ""~/linux/new/"" using zsh with ""extended_glob""",mv,nl2bash,train
+"move server.log to 'logs' directory with new name as the current date formatted as ""%y%m%d%h%m"" and with '.log' extension",mv,nl2bash,train
+moves file '$2' to the folder where '$1' file is located.,mv,nl2bash,train
+moves the file that named like file $1 from '/tmp' folder to the folder where $2 file is located.,mv,nl2bash,train
+"page through a list of all running processes on the system, with those taking most cpu at the top of the list.",ps,nl2bash,train
+"page through the contents of 'file', but excess from lines that don't fit within the screen/window width is cut.",cat,nl2bash,train
+page through the information of the system's php setup.,cat,nl2bash,train
+"print ""/tmp/myfile"" starting at line 11",cat,nl2bash,train
+print 'infile' content with line numbers,cat,nl2bash,train
+print cpu usage and memory usage of all unique processes on a system,ps,nl2bash,train
+"print cpu usage and memory usage of processes running ""mysql""",ps,nl2bash,train
+print pid and user of processes running ssh or sshd and replace sequential spaces with a single space,ps,nl2bash,train
+print concatenated content of all files ending with '.foo' under the current folder,cat,nl2bash,train
+"print content of 'a' file, showing all non-printing characters including tab characters, and displaying $ at the end of each line.",cat,nl2bash,train
+"print content of 'filename' file, showing all non-printing characters and displaying $ at the end of each line.",cat,nl2bash,train
+print content of all files ending with '*.foo' under the current directory,cat,nl2bash,train
+print current shell using process id,ps,nl2bash,train
+print directories in the the current directory as a list with no report information,ls,nl2bash,train
+print entire virtual memory usage of the current user,ps,nl2bash,train
+"print file information of command ""passwd""",ls,nl2bash,train
+"print file information of command ""studio""",ls,nl2bash,train
+"print file information of the executable file of command ""g++""",ls,nl2bash,train
+"print file information of the executable file of command ""gcc""",ls,nl2bash,train
+print file size and user name with color support for each file in the current directory tree,ls,nl2bash,train
+"print flow of random data, showing all non-printing characters",cat,nl2bash,train
+print information of the process running the current script as the current user,ps,nl2bash,train
+print lines that only unique ones in 'set1' and 'set2' files,cat,nl2bash,train
+print name of user with current euid.,ps,nl2bash,train
+print permissions of every directory in the current directory tree,ls,nl2bash,train
+"print the pids of the current user's instances of ""firefox""",ps,nl2bash,train
+"print the contents of ""$file"" starting from line 2",cat,nl2bash,train
+"print the contents of ""little_commas.txt""",cat,nl2bash,train
+"print the contents of ""filename""",cat,nl2bash,train
+"print the contents of ""foo.txt"" starting with line 2",cat,nl2bash,train
+"print the contents of ""my_script.py""",cat,nl2bash,train
+"print the contents of ""n""",cat,nl2bash,train
+"print the contents of ""order.txt""",cat,nl2bash,train
+"print the contents of ""xx.sh""",cat,nl2bash,train
+"print the contents of ""~/.ssh/config""",cat,nl2bash,train
+print the current directory tree,ls,nl2bash,train
+print the current directory tree with file permissions,ls,nl2bash,train
+print the current directory tree with file sizes,ls,nl2bash,train
+print the current directory tree with the date of last modification for each file or directory,ls,nl2bash,train
+print the current shell,ps,nl2bash,train
+"print the file content of command ""f""",cat,nl2bash,train
+print the file size and directory size in human readable format of the current directory tree 2 levels deep,ls,nl2bash,train
+"print the first line of output after alphabetically sorting the file ""set""",cat,nl2bash,train
+print the full path prefix for all files in the current directory tree as a list,ls,nl2bash,train
+print the help message for tree,ls,nl2bash,train
+"print the last 10 lines of ""great-big-file.log""",cat,nl2bash,train
+print the last 10 lines of the file '/var/log/syslog',cat,nl2bash,train
+"print the last line of the alphabetically sorted lines in file ""set""",cat,nl2bash,train
+"print virtual memory usage of all processes owned by ""jbos[s]""",ps,nl2bash,train
+prints a process tree for each process of user 'username'.,ps,nl2bash,train
+prints file.txt without the last n bytes,cat,nl2bash,train
+prints full path of a 'cat.wav' file in a current folder.,ls,nl2bash,train
+prints full path to files in a current folder.,ls,nl2bash,train
+prints full path to files with dot in name in a current folder.,ls,nl2bash,train
+prints help on 'cp' utility.,cp,nl2bash,train
+prints long listing of ${0} file.,ls,nl2bash,train
+"prints long listing of content in a root folder, including hidden files, with human-readable sizes, and stores output to '/root/test.out' file.",ls,nl2bash,train
+"prints long listing of directories '/tmp', '/tnt' themselves.",ls,nl2bash,train
+prints long listing of file 'file.ext'.,ls,nl2bash,train
+prints long listing of top ten most memory using processes in a system.,ps,nl2bash,train
+prints process tree for each process owned by user 'username'.,ps,nl2bash,train
+prints top ten of most memory using processes in system.,ps,nl2bash,train
+receive input and print it to terminal,cat,nl2bash,train
+receive input and print it to terminal preceeding with line number,cat,nl2bash,train
+"recursively copies ""$1"" to ""$2"".",cp,nl2bash,train
+recursively copies '$1' directory to '$2' directory.,cp,nl2bash,train
+recursively copies '../include/gtest' directory to '~/usr/gtest/include/'.,cp,nl2bash,train
+recursively copies 'srcfolder' to the 'destfolder/',cp,nl2bash,train
+"recursively copies 'include/gtest' to '/usr/include', preserving all attributes, and copying symlinks as symlinks, without following in source files.",cp,nl2bash,train
+recursively copies 'src' to 'dest' preserving overwriting the existing files.,cp,nl2bash,train
+"recursively copies /mnt/usr/lib to the '/usr/' directory, creating symbolic links on each file instead of real copying them.",cp,nl2bash,train
+"recursively copies everything from '/source/path/*' to the '/destination/path/', preserving from overwriting existing files, and printing info message on each operation.",cp,nl2bash,train
+"recursively copy everything in /source/path whose name doesn't begin with a period, to /destination/path, without overwriting existing files, and outputting a line for each file copied or skipped.",cp,nl2bash,train
+recursively list contents of the current directory in a tree-like format,ls,nl2bash,train
+recursively lists all files in a current folder in long format.,ls,nl2bash,train
+recursively print all files and directories in the current directory tree,ls,nl2bash,train
+recursively print all files and directories in the current directory tree including hidden files,ls,nl2bash,train
+"recursively removes $tmpdir folder, prompting user on each deletion.",rm,nl2bash,train
+"recursively removes 'classes' folder, prompting user on each deletion.",rm,nl2bash,train
+recursively removes all files like '*.pyc' in a current folder.,rm,nl2bash,train
+recursively removes all files like '.ds_store' from current folder.,rm,nl2bash,train
+recursively removes all files like '_*' and '.ds_store' from /var/www/html/ folder.,rm,nl2bash,train
+"remove empty folder, and skip error message if one is not empty.",rm,nl2bash,train
+remove everything in a current folder without prompting.,rm,nl2bash,train
+"removes 'foldername', and removes all content within if 'foldername' is folder.",rm,nl2bash,train
+removes 'foo' file.,rm,nl2bash,train
+"removes all files like '*.bak' in a current folder, and prints messages about what is being done.",rm,nl2bash,train
+removes all files like 'a*.pdf' from current folder without prompting.,rm,nl2bash,train
+removes all listed folders with content in sudo mode.,rm,nl2bash,train
+removes all top-level *.pdf files in a current folder.,rm,nl2bash,train
+removes any empty folder that matches pattern ed*.,rm,nl2bash,train
+removes empty folder 'edi' and 'edw'.,rm,nl2bash,train
+"removes empty folder, and hides error message if one is not empty.",rm,nl2bash,train
+removes files that are listed in file 'xaa'.,rm,nl2bash,train
+removes files ~/.android/adbkey and ~/.android/adbkey.pub without prompting.,rm,nl2bash,train
+removes the last 2 lines from a file,cat,nl2bash,train
+"rename ""/usr/bin/php"" to ""/usr/bin/~php""",mv,nl2bash,train
+"rename ""tux.png"" to "".tux.png""",mv,nl2bash,train
+"rename ""blah1"" to ""blah1-new""",mv,nl2bash,train
+"rename ""blah2"" to ""blah2-new""",mv,nl2bash,train
+"rename ""fghfilea"" to ""jklfilea""",mv,nl2bash,train
+"rename ""file0001.txt"" to ""1.txt""",mv,nl2bash,train
+"rename ""file001abc.txt"" to ""abc1.txt""",mv,nl2bash,train
+"rename ""new"" to ""old"" and backup to ""old.old"" if ""old"" exists",mv,nl2bash,train
+"rename ""new"" to ""old"" and make a backup if ""old"" exists",mv,nl2bash,train
+"rename ""old"" to ""tmp""",mv,nl2bash,train
+"rename ""original.filename"" to ""new.original.filename""",mv,nl2bash,train
+"rename ""svnlog.py"" to ""svnlog""",mv,nl2bash,train
+"rename ""www_new"" to ""www"" even if ""www"" directory exists",mv,nl2bash,train
+"rename absolute path of symbolic link ""dirln"" to ""dir2""",mv,nl2bash,train
+"rename file ""edited_blah.tmp"" to ""/etc/blah""",mv,nl2bash,train
+"run 'top' in batch mode (don't accept user input) with delay of 1 second between updates, and duplicate the standard output to file 'output.log' in current directory.",ps,nl2bash,train
+"search for ""mpirun"" in all processes owned by the current user",ps,nl2bash,train
+"send sighup signal to all ssh server processes, causing them to re-read the ssh server configuration.",kill,nl2bash,train
+"send sigkill signal to all processes using tcp port 8080, terminating them instantly.",kill,nl2bash,train
+"send sigkill signal to process id 16085, killing it instantly.",kill,nl2bash,train
+"send sigkill signal to processes id 18581, 18582, and 18583, killing them instantly.",kill,nl2bash,train
+"send sigterm (signal 15) signal to all process whose username is ""username"" and whose command is ""your_command"".",ps,nl2bash,train
+send sigterm (signal 15) to all processes using tcp port 6000 on the system using root account.,kill,nl2bash,train
+send sigterm (signal 15) to all processes using tcp port 6000 on the system.,kill,nl2bash,train
+"send sigterm signal to all processes using tcp port 8080, requesting them to terminate.",kill,nl2bash,train
+"send sigterm signal to all python processes running script ""csp_build.py""",kill,nl2bash,train
+"send sigterm signal to any process which 'ps' lists as ""python csp_build.py""",kill,nl2bash,train
+send sigterm signal to entire process tree starting from id 24901 and below.,kill,nl2bash,train
+send sigterm signal to entire session of processes containing process whose id is 21709.,kill,nl2bash,train
+"send sigterm signal to entire session of processes containing processes whose command match ""rsync"".",kill,nl2bash,train
+send sigterm signal to first process sent to background by the current shell.,kill,nl2bash,train
+send sigterm signal to last process sent to background by the current shell.,kill,nl2bash,train
+"send sigterm signal to the first process whose command matches ""csp_build""",ps,nl2bash,train
+send term signal to process with id listed in '/var/run/databasesynchronizerclient.pid' file,kill,nl2bash,train
+"send the sigterm signal to all processes whose command matches ""bad_process"" and which have used more than 100 seconds of total cpu time.",ps,nl2bash,train
+set the modification timestamp of file 'filename' to specified date/time.,touch,nl2bash,train
+set the timestamp of b to the same one as a,touch,nl2bash,train
+"set timestamp of b to the timestamp in stat format specified by variable ""old_time""",touch,nl2bash,train
+set timestamp of all php files in current directory to date specified.,touch,nl2bash,train
+set timestamp of old_file.dat to specified timestamp.,touch,nl2bash,train
+"show all processes that have a tty in format ""%p %r %y %x %c """,ps,nl2bash,train
+"show all running processes with a name matching ""postgres""",ps,nl2bash,train
+show files in maximum 1 level down the current directory that were modified less than 1 day ago from today,cat,nl2bash,train
+show total memory used by processes in mb,ps,nl2bash,train
+sort and show top 10 processes by memory usage,ps,nl2bash,train
+takes folder path from string '/path/to/copy/file/to/is/very/deep/there' and created it with all parents.,mkdir,nl2bash,train
+terminate amarok immediately.,kill,nl2bash,train
+"the file ""files_to_find.txt"" contains a list of filenames, create each file or update its timestamp if it exists.",touch,nl2bash,train
+"variable pid contains a process id, check if this process exists - resulting exit status from this command will be zero if it does and current user has permission to send it signals.",kill,nl2bash,train
+"variable pid contains a process id, send sigterm to this process if it exists.",kill,nl2bash,train
+"concatenates file1.txt, file2.txt, and file3.txt with the filenames printed at the beginning of file contents",cat,nl2bash,train
+copy all files which do not have execute permission to another folder,cp,nl2bash,train
+create directories a b c d e,mkdir,nl2bash,train
+create directories bravo_dir and alpha_dir,mkdir,nl2bash,train
+create directories mnt and point,mkdir,nl2bash,train
+create directory /data/db,mkdir,nl2bash,train
+create directory /etc/cron.5minute,mkdir,nl2bash,train
+create directory /etc/cron.minute,mkdir,nl2bash,train
+create directory /path/to/destination,mkdir,nl2bash,train
+create directory /tmp/foo,mkdir,nl2bash,train
+create directory /tmp/new,mkdir,nl2bash,train
+create directory /var/svn as user root,mkdir,nl2bash,train
+create directory testproject,mkdir,nl2bash,train
+create directory aaa,mkdir,nl2bash,train
+create directory certs,mkdir,nl2bash,train
+create directory destdir,mkdir,nl2bash,train
+create directory dir,mkdir,nl2bash,train
+create directory dir1,mkdir,nl2bash,train
+create directory dirname with permissions 777,mkdir,nl2bash,train
+create directory es if it is not exist and create direcoty lc_messages,mkdir,nl2bash,train
+create directory log into home directory,mkdir,nl2bash,train
+create directory new_dir,mkdir,nl2bash,train
+create directory practice into home directory,mkdir,nl2bash,train
+create directory public_html into home directory,mkdir,nl2bash,train
+create directory saxon_docs,mkdir,nl2bash,train
+create directory subdirectory,mkdir,nl2bash,train
+create directory temp into home directory,mkdir,nl2bash,train
+create directory testexpress,mkdir,nl2bash,train
+display the contents of all the regular files in the current folder and save the output to out.txt,cat,nl2bash,train
+find all regular/normal files which have execute permission in current folder and copy them to another folder,cp,nl2bash,train
+kill all background processes,kill,nl2bash,train
+kill all jobs,kill,nl2bash,train
+kills a running program 'python csp_build.py',ps,nl2bash,train
+prints first line of $bigfile,cat,nl2bash,train
+prints top 10 processes sorted by memory usage,ps,nl2bash,train
+removes last n lines from file.txt,cat,nl2bash,train
+returns the first 100 bytes in the file,cat,nl2bash,train
+"show processes for all users, their user/owner, and those not attached to a terminal",ps,nl2bash,train
+verbosely create intermediate directoriy tmp as required and directory boostinst,mkdir,nl2bash,train
+"display process information twice, waiting one second between each, filtering out the header line.",ps,nl2bash,test
+"display numbers of processes in following states: running, sleeping, stopped, and defunct (zombie).",ps,nl2bash,test
+"display process information for all processes whose command line contains ""processname"".",ps,nl2bash,test
+monitor only processes whose command contains string_to_match_in_cmd_line.,ps,nl2bash,test
+"copy loadable kernel module ""mymodule.ko"" to the drivers in modules directory matchig current kernel.",cp,nl2bash,test
+check if process id 1 exists (init or systemd) and current user has permission to send it signals.,kill,nl2bash,test
+clean up all zombie processes by instantly killing their parent process with sigkill signal.,kill,nl2bash,test
+"copies """"$project_dir""/itunesartwork"", to the 'payload/itunesartwork', rewriting files if necessary.",cp,nl2bash,test
+copies ${file} to collect folder with unique name formatted like 'job_xxxxxxxxx'.,cp,nl2bash,test
+"copies '[macvim_source_folder]/src/macvim/mvim' to the  '/usr/local/bin', printing info message on each operation.",cp,nl2bash,test
+"copy file 'src' to 'dest', except if 'dest' already exists.",cp,nl2bash,test
+"create 998 directories one inside another with sequential names folder1, folder2, ... folder998 and create an additional folder named 'folder9991000' inside the last 'folder998' directory",mkdir,nl2bash,test
+"create an empty file called ""emptyfile.c""",cp,nl2bash,test
+create directorie(s) 'some/path' as required in the current directory,mkdir,nl2bash,test
+create directory dir2,mkdir,nl2bash,test
+"create intermediate directories ""b and ""c"" as required and directory ""c""",mkdir,nl2bash,test
+"create intermediate directories ""full"", ""path"" as required and directory ""to""",mkdir,nl2bash,test
+create intermediate directories as required,mkdir,nl2bash,test
+"create intermediate directories ~/foo/bar/ as required and directories baz, bif, bang",mkdir,nl2bash,test
+"display permissions, user, group, and full path for each file in the current directory tree",ls,nl2bash,test
+"display permissions, user, group, and full path for each file in the current directory tree as a list",ls,nl2bash,test
+"display the content of yourfile.txt, waiting for user input at each page.",cat,nl2bash,test
+"display the contents of ""text""",cat,nl2bash,test
+"ensure all 5 of uedp0{1..5}_20120821.csv files exist, creating empty files for any missing ones (updates the file's timestamps)",touch,nl2bash,test
+"forcibly removes files  '/tmp/stored_exception', '/tmp/stored_exception_line', '/tmp/stored_exception_source'",rm,nl2bash,test
+get a path name of a process id,ps,nl2bash,test
+get the current shell's executable name from the output of 'ps'.,ps,nl2bash,test
+get virtual private memory use of process,ps,nl2bash,test
+immediately kill all child processes of parent process whose id is specified by the variable ppid.,ps,nl2bash,test
+"kill all processes matching the string ""myprocessname""",ps,nl2bash,test
+"list the combined path of the current working directory and ""file.txt""",ls,nl2bash,test
+lists '/tmp/hashmap.$1' file or folder '/tmp/hashmap.$1' content one file per line.,ls,nl2bash,test
+lists all directories in a current folder.,ls,nl2bash,test
+"lists all files in a current folder, separating names with comma.",ls,nl2bash,test
+lists all top-level files in a '/home/dreftymac/' folder.,ls,nl2bash,test
+"make 3 directories named ""$home/labs/lab4a/folder"" followed by a 3 width zero padded number from 1 to 3",mkdir,nl2bash,test
+make a copy of the entire contents of dir1 in the pictures directory located in the user's home directory.,cp,nl2bash,test
+"make directories ""project/{lib/ext,bin,src,doc/{html,info,pdf},demo/stat/a}"" as needed and do not cause an error if it exists",mkdir,nl2bash,test
+"make directories ""tmp/real_dir1"" and ""tmp/real_dir2"" as needed",mkdir,nl2bash,test
+"make directories a, b, c, ..., z under path2 as needed.",mkdir,nl2bash,test
+"make directories to ""$target_path"" as needed without causing an error if it exists",mkdir,nl2bash,test
+"make directories to ""/tmp/boostinst"" as needed and print a message for each created directory",mkdir,nl2bash,test
+"make directories to file ""/full/path/to/file.txt"" as needed",mkdir,nl2bash,test
+"make directory ""/tmp/new""",mkdir,nl2bash,test
+"make directory ""/var/svn""",mkdir,nl2bash,test
+"make directory ""alpha_real""",mkdir,nl2bash,test
+"make directory ""backup""",mkdir,nl2bash,test
+"make directory ""certs""",mkdir,nl2bash,test
+"make directory ""saxon_docs""",mkdir,nl2bash,test
+"make directory ""subdirectory""",mkdir,nl2bash,test
+"make directory ""tata""",mkdir,nl2bash,test
+"move ""tobecopied/tobeexcluded"" to the current directory",mv,nl2bash,test
+"move all hidden files in ""/path/subfolder/"" to ""/path/""",mv,nl2bash,test
+"move all hidden files in ""wordpress"" to the current directory",mv,nl2bash,test
+"page through the contents of file 'file_name', positioning the view at the first occurrence of regular expression 'regex'.",cat,nl2bash,test
+page through the output of running the specified php file.,cat,nl2bash,test
+"print ""file1.txt"" ""file2.txt"" and ""file3.txt"" with filename headers",cat,nl2bash,test
+"print ""huge-file.log"" starting at line 1000001",cat,nl2bash,test
+print a column of cpu usage numbers,ps,nl2bash,test
+"print appended data in ""/var/log/syslog"" as the file grows",cat,nl2bash,test
+print command with pid 11383,ps,nl2bash,test
+print content of /etc/passwd and /etc/group files,cat,nl2bash,test
+print help on 'cat' command usage,cat,nl2bash,test
+"print the contents of ""numbers.txt""",cat,nl2bash,test
+"print the current user's mail file in ""/var/spool/mail""",cat,nl2bash,test
+"print the file content of command ""[whatever]""",cat,nl2bash,test
+print the full path of a 'file.txt' file in the current folder.,ls,nl2bash,test
+"print the last 10 lines of '/var/log/syslog', printing out any additional data appended to the file",cat,nl2bash,test
+"print the last 1000 lines of all files matching ""/var/spool/cron/*""",cat,nl2bash,test
+prints list of processes in system ascending by memory usage.,ps,nl2bash,test
+"prints long listing of ""$dir/$file"" file.",ls,nl2bash,test
+prints long listing of content in the current folder with c-style escapes for nongraphic characters,ls,nl2bash,test
+prints the first n bytes of file.txt,cat,nl2bash,test
+"recursively copies ""$appname.app"", preserving symlinks as symlinks to the 'payload' directory.",cp,nl2bash,test
+recursively copies everything under the 'current' folder to the '.hiddendir' folder.,cp,nl2bash,test
+recursively lists all *.py and *.html files in a current folder.,ls,nl2bash,test
+"recursively lists all files in a current folder in long format, sorting by modification time.",ls,nl2bash,test
+recursively print all directories in the current directory tree,ls,nl2bash,test
+"recursively print all files and directories in the directory tree ""$absolute/path/of/your/dir""",ls,nl2bash,test
+"recursively removes all files and folders that match pattern '/usr/local/{lib/node{,/.npm,_modules},bin,share/man}/npm*'",rm,nl2bash,test
+remove all *.mp3 files in tmp directory but not in it's subdirectories,rm,nl2bash,test
+remove everything in a current folder prompting user on each action.,rm,nl2bash,test
+"remove the files or directories 'bin/node', 'bin/node-waf', 'include/node', 'lib/node', 'lib/pkgconfig/nodejs.pc' and 'share/man/man1/node' with superuser privilege",rm,nl2bash,test
+"remove the files or directories 'bin/node', 'bin/node-waf', 'include/node', 'lib/node', 'lib/pkgconfig/nodejs.pc' and 'share/man/man1/node.1'",rm,nl2bash,test
+removes '/var/lib/mongodb/mongod.lock' in 'sudo' mode.,rm,nl2bash,test
+removes 'latest' folder if empty.,rm,nl2bash,test
+removes empty folder 'symlink'.,rm,nl2bash,test
+"removes files 'junk1', 'junk2', 'junk3'.",rm,nl2bash,test
+"reverse the order of lines in ""myfile.txt"" using bsd ""tail"" command",cat,nl2bash,test
+"search for ""largecalculation"" in all processes owned by the current user",ps,nl2bash,test
+send sighup (hangup) signal to all parents of zombie processes.,kill,nl2bash,test
+"send sighup (hangup) signal to nginx master process, causing it to re-read its configuration and restart child processes if necessary.",kill,nl2bash,test
+"send sigkill (signal 9) signal to all processes whose command matches ""csp_build""",kill,nl2bash,test
+"send sigkill to all processes owned by user 'daniel', terminating them instantly.",kill,nl2bash,test
+"send sigterm signal to all 'firefox' processes, requesting them to terminate.",kill,nl2bash,test
+"send sigwinch process to current shell, causing it to update the lines and columns variables which describe the size of the screen/window in characters.",kill,nl2bash,test
+"show all running processes with name matching ""postgres""",ps,nl2bash,test
+start 'top' to monitor all processes with the default settings.,ps,nl2bash,test
+update the timestamp of '/tmp/$$' to the current month and day,touch,nl2bash,test
+"update the timestamp of 'filename', or create an empty file if it doesn't exist.",touch,nl2bash,test
+create directories foo and bar,mkdir,nl2bash,test
+"create directory "".hiddendir""",mkdir,nl2bash,test
+create directory /cpuset,mkdir,nl2bash,test
+create directory /etc/cron.15sec,mkdir,nl2bash,test
+create directory aaa/bbb,mkdir,nl2bash,test
+create directory backup,mkdir,nl2bash,test
+create directory foo,mkdir,nl2bash,test
+create directory tata,mkdir,nl2bash,test
+kill group leader,kill,nl2bash,test
+show every process please,ps,handwritten,test
+prosesses,ps,handwritten,test
+pss,ps,handwritten,test
+list the procs,ps,handwritten,test
+kil 3,kill,handwritten,test
+please terminate process 4,kill,handwritten,test
+memroy map,mem,handwritten,test
+show the memory please,mem,handwritten,test
+free memory left,memstats,handwritten,test
+allocate 300 kb for process 2,alloc,handwritten,test
+alocate 100 to 1,alloc,handwritten,test
+release process 2 memory,free,handwritten,test
+show me the files,ls,handwritten,test
+lst files,ls,handwritten,test
+read notes.txt,cat,handwritten,test
+show what's in a.txt,cat,handwritten,test
+create a folder docs,mkdir,handwritten,test
+mkdri docs,mkdir,handwritten,test
+remove notes.txt,rm,handwritten,test
+run fcfs,run,handwritten,test
+schedule with sjf,run,handwritten,test
+compare the algorithms,compare,handwritten,test
+send hi from 1 to 2,send,handwritten,test
+inbox of process 2,recv,handwritten,test
+message log,msgs,handwritten,test
+devices status,devices,handwritten,test
+is the disk busy,devices,handwritten,test
+io history,iolog,handwritten,test
+deadlock demo,demo,handwritten,test
+who has the locks,locks,handwritten,test
+sytem status,status,handwritten,test
+hlep,help,handwritten,test
+quit please,exit,handwritten,test
+new process editor burst 5,new,handwritten,test
+process 2 needs the printer,io,handwritten,test
+move notes.txt to docs,mv,handwritten,test
+make a duplicate of a.txt named b.txt,cp,handwritten,test

@@ -1,0 +1,5 @@
+# tkinter, cmd, threading, queue ... come with Python
+scikit-learn>=1.4
+joblib>=1.3
+pandas>=2.0
+matplotlib>=3.8
