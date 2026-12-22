@@ -100,4 +100,3 @@ to main directly.
 | Ali Saed | - | I/O Management | services/io |
 | Mostafa Tayel | - | CLI + GUI + AI | ui/, ai/cli_model.py |
 
-TODO: one paragraph per member explaining what they built.
